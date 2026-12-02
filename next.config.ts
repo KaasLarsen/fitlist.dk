@@ -34,6 +34,11 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
+    // Færre optimizer-varianter + længere CDN-cache = lavere Image Optimization-regning.
+    minimumCacheTTL: 60 * 60 * 24 * 30,
+    qualities: [75],
+    deviceSizes: [640, 750, 1080, 1280],
+    imageSizes: [96, 256, 384],
     remotePatterns: [
       { protocol: "https", hostname: "cdn.shopify.com", pathname: "/**" },
       { protocol: "https", hostname: "www.apuls.dk", pathname: "/**" },
