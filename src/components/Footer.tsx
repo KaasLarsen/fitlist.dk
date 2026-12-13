@@ -44,7 +44,13 @@ export function Footer() {
             Maskiner
           </Link>
           <Link href="/hjemme-gym" className="transition-colors hover:text-foreground">
-            Hjemme-gym
+            Find din maskine
+          </Link>
+          <Link
+            href="/kalorieberegner"
+            className="transition-colors hover:text-foreground"
+          >
+            Kalorier
           </Link>
           <Link href="/guides" className="transition-colors hover:text-foreground">
             Guides

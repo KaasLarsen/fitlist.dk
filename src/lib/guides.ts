@@ -1,5 +1,7 @@
 import { getAffiliate } from "@/lib/affiliates";
+import { aftercareGuides } from "@/lib/aftercare-guides";
 import { longTailGuides } from "@/lib/long-tail-guides";
+import { modelDuelGuides } from "@/lib/model-duel-guides";
 import { priceTierGuides } from "@/lib/price-tier-guides";
 import { problemSolverGuides } from "@/lib/problem-solver-guides";
 import { recoveryGuides } from "@/lib/recovery-guides";
@@ -1326,6 +1328,8 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "saadan-smoerer-du-loebebaandet-2026",
+      "underlag-under-traeningsmaskiner-lejlighed-2026",
       "bedste-loebebaand-under-4000-kr-2026",
       "reebok-i-run-4-5-loebebaand-2026",
       "ascendic-7021-loebebaand-2026",
@@ -1578,6 +1582,9 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "4-ugers-program-til-romaskine-2026",
+      "concept2-model-d-vs-masterfit-170-2026",
+      "rens-vandtanken-paa-romaskine-2026",
       "airbike-eller-romaskine-vaegttab-2026",
       "masterfit-170-romaskine-2026",
       "bedste-romaskine-under-5000-kr-2026",
@@ -2113,6 +2120,7 @@ export const guides: Guide[] = [
       "bedste-motionscykel-2026",
       "bedste-crosstrainer-2026",
       "bedste-loebebaand-2026",
+      "titan-life-s72-vs-odin-s1000-2026",
       "titan-life-s72-spinningcykel-2026",
       "titan-life-b35-motionscykel-2026",
       "odin-s1000-spinningcykel-2026",
@@ -3445,6 +3453,7 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "20-minutters-hiit-til-airbike-2026",
       "airbike-eller-romaskine-vaegttab-2026",
       "odin-a1000-airbike-2026",
       "bedste-smartcykel-2026",
@@ -3682,6 +3691,7 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "stram-kabler-paa-multistation-2026",
       "multistation-til-garage-kaelder-2026",
       "bedste-justerbar-traeningsbaenk-2026",
       "bedste-styrkemaskiner-2026",
@@ -12480,6 +12490,7 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "rens-vandtanken-paa-romaskine-2026",
       "odin-r1800-vandromaskine-2026",
       "bedste-romaskine-2026",
       "bedste-stoejsvag-romaskine-2026",
@@ -15994,4 +16005,6 @@ export const guides: Guide[] = [
   ...strengthClusterGuides,
   ...longTailGuides,
   ...problemSolverGuides,
+  ...aftercareGuides,
+  ...modelDuelGuides,
 ];

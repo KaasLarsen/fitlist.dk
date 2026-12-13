@@ -4,10 +4,20 @@ import { getCategory } from "./categories";
 import {
   BUDGETS,
   FOCUSES,
+  NOISES,
   SPACES,
+  applyNoise,
   getSetup,
   isOutsideBudget,
 } from "./home-gym";
+
+const NOISY = new Set([
+  "Apuls.dk:15828",
+  "HomeX.dk:3179",
+  "Apuls.dk:15650",
+  "Apuls.dk:12006",
+  "Fitnessgruppen.dk:144",
+]);
 
 describe("home gym matrix", () => {
   it("covers every combination with unique products and real categories", () => {
@@ -39,6 +49,28 @@ describe("home gym matrix", () => {
                 category.intents.some((intent) => intent.slug === slot.intentSlug),
                 `${slot.categorySlug}/${slot.intentSlug}`,
               );
+            }
+          }
+        }
+      }
+    }
+  });
+});
+
+describe("applyNoise", () => {
+  it("fjerner løbebånd og airbike når stilhed er et krav", () => {
+    for (const space of SPACES) {
+      for (const focus of FOCUSES) {
+        for (const budget of BUDGETS) {
+          for (const noise of NOISES) {
+            const setup = applyNoise(getSetup(space.id, focus.id, budget.id), noise.id);
+            const ids = setup.slots.map((slot) => slot.feedProductId);
+            assert.equal(new Set(ids).size, ids.length);
+            if (noise.id === "stille") {
+              for (const id of ids) {
+                assert.equal(NOISY.has(id), false, `${space.id}/${focus.id}/${budget.id} ${id}`);
+              }
+              assert.equal(/airbike|løbebånd|assault/i.test(setup.title), false, setup.title);
             }
           }
         }

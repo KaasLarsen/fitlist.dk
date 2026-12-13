@@ -66,6 +66,18 @@ const MODEL_VS = [
     slug: "titan-life-b35-vs-ascendic-8001-2026",
     image: "/images/categories/motionscykel.webp",
   },
+  {
+    label: "Titan LIFE S72 vs. Odin S1000",
+    short: "Klassisk spin eller Zwift",
+    slug: "titan-life-s72-vs-odin-s1000-2026",
+    image: "/images/categories/motionscykel.webp",
+  },
+  {
+    label: "Concept2 vs. Masterfit 170",
+    short: "Luft-reference eller stille magnet",
+    slug: "concept2-model-d-vs-masterfit-170-2026",
+    image: "/images/categories/romaskine.webp",
+  },
 ] as const;
 
 function ComparisonCard({

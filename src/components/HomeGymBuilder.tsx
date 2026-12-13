@@ -8,18 +8,21 @@ import { formatPriceDkk } from "@/lib/format-price";
 import {
   BUDGETS,
   FOCUSES,
+  NOISES,
   SPACES,
   builderHref,
   resolveSetup,
   type BudgetId,
   type FocusId,
   type HomeGymOffer,
+  type NoiseId,
   type SpaceId,
 } from "@/lib/home-gym";
 
 type Selection = {
   space: SpaceId | null;
   focus: FocusId | null;
+  noise: NoiseId | null;
   budget: BudgetId | null;
 };
 
@@ -28,7 +31,7 @@ type Props = {
   initial: Selection;
 };
 
-const STEPS = ["Plads", "Fokus", "Budget"] as const;
+const STEPS = ["Plads", "Fokus", "Støj", "Budget"] as const;
 
 export function HomeGymBuilder({ products, initial }: Props) {
   const router = useRouter();
@@ -44,26 +47,36 @@ export function HomeGymBuilder({ products, initial }: Props) {
   useEffect(() => {
     if (!interacted.current) return;
     headingRef.current?.focus();
-  }, [selection.space, selection.focus, selection.budget]);
+  }, [selection.space, selection.focus, selection.noise, selection.budget]);
 
   function go(next: Selection) {
     interacted.current = true;
     router.push(builderHref(next), { scroll: true });
   }
 
-  const step = !selection.space ? 0 : !selection.focus ? 1 : !selection.budget ? 2 : 3;
+  const step = !selection.space
+    ? 0
+    : !selection.focus
+      ? 1
+      : !selection.noise
+        ? 2
+        : !selection.budget
+          ? 3
+          : 4;
   const setup =
-    selection.space && selection.focus && selection.budget
+    selection.space && selection.focus && selection.noise && selection.budget
       ? resolveSetup(
           selection.space,
           selection.focus,
           selection.budget,
           productsById,
+          selection.noise,
         )
       : null;
 
   const spaceLabel = SPACES.find((item) => item.id === selection.space)?.label;
   const focusLabel = FOCUSES.find((item) => item.id === selection.focus)?.label;
+  const noiseLabel = NOISES.find((item) => item.id === selection.noise)?.label;
   const budgetLabel = BUDGETS.find((item) => item.id === selection.budget)?.label;
 
   return (
@@ -79,13 +92,31 @@ export function HomeGymBuilder({ products, initial }: Props) {
                 aria-current={current ? "step" : undefined}
                 onClick={() => {
                   if (index === 0) {
-                    go({ space: null, focus: null, budget: null });
+                    go({ space: null, focus: null, noise: null, budget: null });
                   } else if (index === 1 && selection.space) {
-                    go({ space: selection.space, focus: null, budget: null });
+                    go({
+                      space: selection.space,
+                      focus: null,
+                      noise: null,
+                      budget: null,
+                    });
                   } else if (index === 2 && selection.space && selection.focus) {
                     go({
                       space: selection.space,
                       focus: selection.focus,
+                      noise: null,
+                      budget: null,
+                    });
+                  } else if (
+                    index === 3 &&
+                    selection.space &&
+                    selection.focus &&
+                    selection.noise
+                  ) {
+                    go({
+                      space: selection.space,
+                      focus: selection.focus,
+                      noise: selection.noise,
                       budget: null,
                     });
                   }
@@ -106,23 +137,37 @@ export function HomeGymBuilder({ products, initial }: Props) {
         })}
       </ol>
 
-      {step < 3 ? (
+      {step < 4 ? (
         <Step
           headingRef={headingRef}
           step={step}
           onChoose={(id) => {
             if (step === 0) {
-              go({ space: id as SpaceId, focus: null, budget: null });
+              go({ space: id as SpaceId, focus: null, noise: null, budget: null });
             } else if (step === 1 && selection.space) {
               go({
                 space: selection.space,
                 focus: id as FocusId,
+                noise: null,
                 budget: null,
               });
             } else if (step === 2 && selection.space && selection.focus) {
               go({
                 space: selection.space,
                 focus: selection.focus,
+                noise: id as NoiseId,
+                budget: null,
+              });
+            } else if (
+              step === 3 &&
+              selection.space &&
+              selection.focus &&
+              selection.noise
+            ) {
+              go({
+                space: selection.space,
+                focus: selection.focus,
+                noise: selection.noise,
                 budget: id as BudgetId,
               });
             }
@@ -131,9 +176,22 @@ export function HomeGymBuilder({ products, initial }: Props) {
             step === 0
               ? null
               : () => {
-                  if (step === 1) go({ space: null, focus: null, budget: null });
-                  else if (selection.space) {
-                    go({ space: selection.space, focus: null, budget: null });
+                  if (step === 1) {
+                    go({ space: null, focus: null, noise: null, budget: null });
+                  } else if (step === 2 && selection.space) {
+                    go({
+                      space: selection.space,
+                      focus: null,
+                      noise: null,
+                      budget: null,
+                    });
+                  } else if (selection.space && selection.focus) {
+                    go({
+                      space: selection.space,
+                      focus: selection.focus,
+                      noise: null,
+                      budget: null,
+                    });
                   }
                 }
           }
@@ -144,17 +202,21 @@ export function HomeGymBuilder({ products, initial }: Props) {
           statusId={statusId}
           spaceLabel={spaceLabel ?? ""}
           focusLabel={focusLabel ?? ""}
+          noiseLabel={noiseLabel ?? ""}
           budgetLabel={budgetLabel ?? ""}
           setup={setup}
           onBack={() => {
-            if (!selection.space || !selection.focus) return;
+            if (!selection.space || !selection.focus || !selection.noise) return;
             go({
               space: selection.space,
               focus: selection.focus,
+              noise: selection.noise,
               budget: null,
             });
           }}
-          onRestart={() => go({ space: null, focus: null, budget: null })}
+          onRestart={() =>
+            go({ space: null, focus: null, noise: null, budget: null })
+          }
         />
       ) : null}
     </div>
@@ -183,10 +245,15 @@ function Step({
             title: "Hvad er dit primære fokus?",
             options: FOCUSES,
           }
-        : {
-            title: "Hvad er dit budget?",
-            options: BUDGETS,
-          };
+        : step === 2
+          ? {
+              title: "Hvor meget støj må der være?",
+              options: NOISES,
+            }
+          : {
+              title: "Hvad er dit budget?",
+              options: BUDGETS,
+            };
 
   return (
     <div className="mt-10">
@@ -233,6 +300,7 @@ function Result({
   statusId,
   spaceLabel,
   focusLabel,
+  noiseLabel,
   budgetLabel,
   setup,
   onBack,
@@ -242,6 +310,7 @@ function Result({
   statusId: string;
   spaceLabel: string;
   focusLabel: string;
+  noiseLabel: string;
   budgetLabel: string;
   setup: ReturnType<typeof resolveSetup>;
   onBack: () => void;
@@ -253,7 +322,7 @@ function Result({
   return (
     <div className="mt-10">
       <p className="font-display text-xs font-medium uppercase tracking-[0.16em] text-muted">
-        {spaceLabel} · {focusLabel} · {budgetLabel}
+        {spaceLabel} · {focusLabel} · {noiseLabel} · {budgetLabel}
       </p>
       <h2
         ref={headingRef}

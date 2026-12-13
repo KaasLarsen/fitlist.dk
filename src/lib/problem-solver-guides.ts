@@ -1899,6 +1899,7 @@ export const problemSolverGuides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "saadan-smoerer-du-loebebaandet-2026",
       "brugt-vs-ny-traeningsmaskine-garanti-2026",
       "bedste-loebebaand-2026",
       "stroemforbrug-loebabaand-crosstrainer-2026",

@@ -1,10 +1,12 @@
 import type { Guide } from "./guides";
+import { recoveryBuyingGuides } from "./recovery-buying-guides";
 
 /**
- * Recovery-guides: isbad, restitution, massagepistol vs foam roller, recovery boots.
+ * Recovery-guides: isbad, restitution, massagepistol vs foam roller, recovery boots,
+ * plus købsguides til billigt isbad, isbad med køling, massagepistol og recovery boots.
  * Kobles til Partner-Ads via feedProductId (live pris + “Se pris”).
  */
-export const recoveryGuides: Guide[] = [
+const recoveryCoreGuides: Guide[] = [
   {
     slug: "den-store-guide-til-isbad-derhjemme-2026",
     title: "Den store guide til isbad derhjemme (2026)",
@@ -156,7 +158,7 @@ export const recoveryGuides: Guide[] = [
       },
     ],
     howToChoose:
-      "Vil du bare teste vanen? Start med isbadekarret. Vil du have ægte volumen til regelmæssig brug uden premium-pris? VirtuFit XXL 375 L. Lange ben og flere pas om ugen? Oval 500 L. Fast rutine året rundt og råd til køling? Hanki komplet. Timing efter træning? Læs Isbad efter styrketræning eller løb. Shop via “Se pris” for aktuelle partnerpriser.",
+      "Vil du bare teste vanen? Start med isbadekarret. Vil du have ægte volumen til regelmæssig brug uden premium-pris? VirtuFit XXL 375 L. Lange ben og flere pas om ugen? Oval 500 L. Fast rutine året rundt og råd til køling? Hanki komplet. Kun kar uden køleenhed: Bedste billige isbad 2026. Kun vandkøler: Bedste isbad med køling 2026. Timing efter træning? Læs Isbad efter styrketræning eller løb. Shop via “Se pris” for aktuelle partnerpriser.",
     learningSections: [
       {
         heading: "Optimal vandtemperatur",
@@ -239,6 +241,8 @@ export const recoveryGuides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "bedste-billige-isbad-2026",
+      "bedste-isbad-med-koeling-2026",
       "isbad-efter-styrketraening-eller-loeb-2026",
       "restitution-efter-hjemmetraening-2026",
       "er-recovery-boots-pengene-vaerd-2026",
@@ -615,6 +619,8 @@ export const recoveryGuides: Guide[] = [
     relatedSlugs: [
       "bedste-gaabaand-2026",
       "gaabaand-til-kontoret-2026",
+      "bedste-massagepistol-2026",
+      "bedste-recovery-boots-2026",
       "massagepistol-vs-foam-roller-2026",
       "den-store-guide-til-isbad-derhjemme-2026",
       "er-recovery-boots-pengene-vaerd-2026",
@@ -629,7 +635,6 @@ export const recoveryGuides: Guide[] = [
     metaDescription:
       "Massagepistol vs foam roller 2026: sammenligning af fordele, ulemper og priser. Hvad du skal vælge til selvmassage derhjemme — med anbefalinger og live priser.",
     categorySlug: "restitution",
-    intentSlug: "massagepistol",
     recommendationsHeading: "Anbefalinger: pistol og roller",
     publishedAt: "2026-11-17",
     updatedAt: "2026-11-17",
@@ -884,6 +889,7 @@ export const recoveryGuides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "bedste-massagepistol-2026",
       "restitution-efter-hjemmetraening-2026",
       "den-store-guide-til-isbad-derhjemme-2026",
       "er-recovery-boots-pengene-vaerd-2026",
@@ -899,7 +905,6 @@ export const recoveryGuides: Guide[] = [
     metaDescription:
       "Recovery boots 2026: er kompressionstøvler pengene værd? Guide til blodcirkulation, løbere/cyklister, trykniveauer, batteritid og størrelser — med anbefalinger.",
     categorySlug: "restitution",
-    intentSlug: "recoveryboots",
     recommendationsHeading: "Anbefalede recovery boots",
     publishedAt: "2026-11-17",
     updatedAt: "2026-11-17",
@@ -1109,6 +1114,7 @@ export const recoveryGuides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "bedste-recovery-boots-2026",
       "restitution-efter-hjemmetraening-2026",
       "den-store-guide-til-isbad-derhjemme-2026",
       "isbad-efter-styrketraening-eller-loeb-2026",
@@ -1116,4 +1122,9 @@ export const recoveryGuides: Guide[] = [
       "bedste-gaabaand-2026",
     ],
   },
+];
+
+export const recoveryGuides: Guide[] = [
+  ...recoveryCoreGuides,
+  ...recoveryBuyingGuides,
 ];

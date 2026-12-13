@@ -70,6 +70,49 @@ export const topicClusters: TopicCluster[] = [
     ],
     categorySlug: "styrkemaskiner",
   },
+  {
+    slug: "isbad-og-kulde",
+    title: "Isbad og kulde",
+    description:
+      "Kar uden køling, cold plunge med vandkøler, og hvornår du går i badet efter træning.",
+    pillarSlug: "den-store-guide-til-isbad-derhjemme-2026",
+    clusterSlugs: [
+      "bedste-billige-isbad-2026",
+      "bedste-isbad-med-koeling-2026",
+      "isbad-efter-styrketraening-eller-loeb-2026",
+    ],
+    categorySlug: "isbad",
+  },
+  {
+    slug: "restitution-grej",
+    title: "Restitution",
+    description:
+      "Massagepistol, recovery boots og det grej, der kommer efter søvnen — ikke i stedet for den.",
+    pillarSlug: "restitution-efter-hjemmetraening-2026",
+    clusterSlugs: [
+      "bedste-massagepistol-2026",
+      "bedste-recovery-boots-2026",
+      "massagepistol-vs-foam-roller-2026",
+      "er-recovery-boots-pengene-vaerd-2026",
+    ],
+    categorySlug: "restitution",
+  },
+  {
+    slug: "efter-koebet",
+    title: "Efter købet",
+    description:
+      "Smøring, vandtank, kabler, begynderprogrammer og underlag — når maskinen allerede står i hjemmet.",
+    pillarSlug: "saadan-smoerer-du-loebebaandet-2026",
+    clusterSlugs: [
+      "loebebaand-glider-eller-hakker-fejlfinding-2026",
+      "rens-vandtanken-paa-romaskine-2026",
+      "stram-kabler-paa-multistation-2026",
+      "4-ugers-program-til-romaskine-2026",
+      "20-minutters-hiit-til-airbike-2026",
+      "underlag-under-traeningsmaskiner-lejlighed-2026",
+    ],
+    categorySlug: "loebebaand",
+  },
 ];
 
 export function getAllTopicClusters(): TopicCluster[] {

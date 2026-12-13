@@ -69,9 +69,24 @@ export const BUDGETS = [
   },
 ] as const;
 
+export const NOISES = [
+  {
+    id: "stille",
+    label: "Lejlighed / stille",
+    description:
+      "Underboen må ikke høre løb eller airbike. Vi vælger stille alternativer.",
+  },
+  {
+    id: "ok",
+    label: "Hus eller kælder",
+    description: "Støj er i orden. Løbebånd og airbike kan være med.",
+  },
+] as const;
+
 export type SpaceId = (typeof SPACES)[number]["id"];
 export type FocusId = (typeof FOCUSES)[number]["id"];
 export type BudgetId = (typeof BUDGETS)[number]["id"];
+export type NoiseId = (typeof NOISES)[number]["id"];
 
 export type HomeGymOffer = {
   id: string;
@@ -985,6 +1000,84 @@ export function parseBudget(value: string | undefined): BudgetId | null {
     : null;
 }
 
+export function parseNoise(value: string | undefined): NoiseId | null {
+  return NOISES.some((noise) => noise.id === value) ? (value as NoiseId) : null;
+}
+
+const NOISY_IDS = new Set([treadFold, treadT56, treadT66, airA1000, assault]);
+
+function quietAlternative(used: Set<string>): GymSlot | null {
+  const options: GymSlot[] = [
+    slot(
+      "Romaskine",
+      "Magnet-romaskine i stedet for løb eller airbike, så underboen kan være i fred.",
+      rowerR10,
+      "romaskine",
+      "stoejsvag",
+    ),
+    slot(
+      "Cykel",
+      "Stille magnetcykel, når løbebånd og airbike er for høje.",
+      bikeB35,
+      "motionscykel",
+      "stoejsvag",
+    ),
+    slot(
+      "Gang",
+      "Gåbånd i stedet for et løbebånd. Gangtempo, ikke løb.",
+      walkingPad,
+      "loebebaand",
+      "gaabaand",
+    ),
+    slot(
+      "Crosstrainer",
+      "Ledvenlig cardio uden løbestød og uden airbike-vifte.",
+      crosstrainer,
+      "crosstrainer",
+      "stoejsvag",
+    ),
+    slot(
+      "Cykel",
+      "Foldbar cykel, når maskinen også skal kunne pakkes væk.",
+      foldBike,
+      "motionscykel",
+    ),
+  ];
+  return options.find((option) => !used.has(option.feedProductId)) ?? null;
+}
+
+/** Byt ægte løbebånd og airbike ud, når stilhed er et hårdt krav. */
+export function applyNoise(tier: GymTier, noise: NoiseId): GymTier {
+  if (noise !== "stille") return tier;
+  const used = new Set(tier.slots.map((item) => item.feedProductId));
+  let swapped = false;
+  const slots = tier.slots.map((item) => {
+    if (!NOISY_IDS.has(item.feedProductId)) return item;
+    used.delete(item.feedProductId);
+    const alt = quietAlternative(used);
+    if (!alt) return item;
+    used.add(alt.feedProductId);
+    swapped = true;
+    return alt;
+  });
+  if (!swapped) return tier;
+  return {
+    title: quietTitle(tier.title),
+    summary: `${tier.summary} Løbebånd og airbike er skiftet ud, fordi støj er et hårdt krav.`,
+    slots,
+  };
+}
+
+/** Overskriften må ikke love en maskine, som stilhedskravet lige har fjernet. */
+function quietTitle(title: string): string {
+  const next = title
+    .replaceAll(/løbebånd/gi, "stille cardio")
+    .replaceAll(/airbike/gi, "stille cardio")
+    .replaceAll(/assault/gi, "stille cardio")
+    .replaceAll(/\bløb\b/gi, "stille cardio");
+  return next.charAt(0).toUpperCase() + next.slice(1);
+}
+
 export function getSetup(
   space: SpaceId,
   focus: FocusId,
@@ -1018,11 +1111,13 @@ export function isOutsideBudget(budget: BudgetId, total: number): boolean {
 export function builderHref(selection: {
   space?: SpaceId | null;
   focus?: FocusId | null;
+  noise?: NoiseId | null;
   budget?: BudgetId | null;
 }): string {
   const params = new URLSearchParams();
   if (selection.space) params.set("plads", selection.space);
   if (selection.focus) params.set("fokus", selection.focus);
+  if (selection.noise) params.set("stoj", selection.noise);
   if (selection.budget) params.set("budget", selection.budget);
   const query = params.toString();
   return query ? `${HOME_GYM_PATH}?${query}` : HOME_GYM_PATH;
@@ -1052,8 +1147,9 @@ export function resolveSetup(
   focus: FocusId,
   budget: BudgetId,
   productsById: ReadonlyMap<string, HomeGymOffer>,
+  noise: NoiseId = "ok",
 ): ResolvedGymSetup {
-  const tier = getSetup(space, focus, budget);
+  const tier = applyNoise(getSetup(space, focus, budget), noise);
   const slots = tier.slots.map((item) => {
     const category = getCategory(item.categorySlug);
     return {
