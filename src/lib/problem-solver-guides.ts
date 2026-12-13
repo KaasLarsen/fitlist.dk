@@ -26,7 +26,7 @@ export const problemSolverGuides: Guide[] = [
     publishedAt: "2026-11-18",
     updatedAt: "2026-11-18",
     intro:
-      "Black Friday, Black Days og januar-udsalg er årets største handelsdage for træningsmaskiner — og også dem, hvor flest danskere køber noget, de aldrig får brugt. Denne guide er ikke en blind “køb nu”-liste. Du får et filter til at spotte reelle rabatter, undgå fejlkøb, og lande på en maskine der matcher bolig og vane. Aktuelle nedsatte varer samler vi løbende på Tilbud. Black Days kører også via vores partnere (se banneret øverst på sitet, når kampagnen er aktiv).",
+      "Black Friday, Black Days og januar-udsalg er årets største handelsdage for træningsmaskiner — og også dem, hvor flest danskere køber noget, de aldrig får brugt. Denne guide er ikke en blind “køb nu”-liste. Du får et filter til at spotte reelle rabatter, undgå fejlkøb, og lande på en maskine der matcher bolig og vane. Aktuelle nedsatte varer samler vi løbende på Tilbud. Juletilbud hos SportGym kører også via vores partnere (se banneret øverst på sitet, når kampagnen er aktiv).",
     criteria: [
       {
         title: "Tjek “før-pris” — ikke kun procent",
@@ -170,7 +170,7 @@ export const problemSolverGuides: Guide[] = [
         heading: "Sådan bruger du Fitlist under udsalg",
         paragraphs: [
           "1) Åbn den relevante købsguide (løbebånd, spinning, romaskine, multistation). 2) Notér 1–2 modeller. 3) Tjek Tilbud og “Se pris” for live partnerpris. 4) Bekræft plads, støj og brugerens vægt. 5) Køb først da.",
-          "Banneret “Black Days” (når det er aktivt) peger direkte til partnerkampagner. Det er affiliate-links — vi får provision, hvis du køber. Det ændrer ikke rådet: køb kun det rigtige.",
+          "Banneret “Juletilbud” (når det er aktivt) peger direkte til SportGyms juleside. Det er et affiliate-link — vi får provision, hvis du køber. Det ændrer ikke rådet: køb kun det rigtige.",
         ],
       },
       {
@@ -212,7 +212,7 @@ export const problemSolverGuides: Guide[] = [
       {
         question: "Hvor ser jeg aktuelle tilbud?",
         answer:
-          "På Fitlists Tilbud-side og via “Se pris” på anbefalingerne. Under Black Days kan partnerbanneret også pege direkte på kampagnesider.",
+          "På Fitlists Tilbud-side og via “Se pris” på anbefalingerne. Under juletilbud kan partnerbanneret også pege direkte på SportGyms juleside.",
       },
       {
         question: "Skal jeg købe den dyreste model, fordi den er “−40 %”?",
