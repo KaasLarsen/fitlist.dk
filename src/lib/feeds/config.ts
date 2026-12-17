@@ -83,6 +83,12 @@ export const PARTNER_ADS_FEEDS: readonly PartnerAdsFeed[] = [
     merchant: "Fitnessgruppen.dk",
   },
   {
+    id: "fysio-shop",
+    bannerId: "117222",
+    feedId: "4359",
+    merchant: "Fysio-shop.dk",
+  },
+  {
     id: "gopad",
     bannerId: "117030",
     feedId: "4326",

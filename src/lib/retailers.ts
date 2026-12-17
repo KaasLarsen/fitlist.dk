@@ -29,6 +29,7 @@ const PARTNER_ADS_DOMAINS: Record<
   fitnessengros: "fitnessengros.dk",
   fitnessfree: "fitnessfree.dk",
   fitnessgruppen: "fitnessgruppen.dk",
+  "fysio-shop": "fysio-shop.dk",
   gopad: "gopad.dk",
   homex: "homex.dk",
   "jt-sport": "jtsport.dk",
