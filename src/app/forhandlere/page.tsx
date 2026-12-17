@@ -44,7 +44,7 @@ export default function ForhandlerePage() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={retailerLogoUrl(retailer.domain)}
+                  src={retailerLogoUrl(retailer)}
                   alt=""
                   width={32}
                   height={32}

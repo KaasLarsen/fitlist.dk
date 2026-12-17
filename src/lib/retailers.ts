@@ -12,6 +12,15 @@ export type Retailer = {
   /** Domæne uden protokol — bruges til logo-favicon. */
   domain: string;
   href: string;
+  /** Lokal override når Google Favicons mangler et brugbart ikon. */
+  logoSrc?: string;
+};
+
+/** Lokale logoer for shops uden favicon (eller med ubrugeligt favicon). */
+const RETAILER_LOGO_OVERRIDES: Partial<
+  Record<(typeof PARTNER_ADS_FEEDS)[number]["id"] | (typeof ADTRACTION_FEEDS)[number]["id"], string>
+> = {
+  "fysio-shop": "/images/retailers/fysio-shop.png",
 };
 
 const PARTNER_ADS_DOMAINS: Record<
@@ -75,8 +84,11 @@ function adtractionShopHref(feedUrl: string): string {
   return `https://track.adtraction.com/t/t?${params.toString()}`;
 }
 
-export function retailerLogoUrl(domain: string): string {
-  return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128`;
+export function retailerLogoUrl(
+  retailer: Pick<Retailer, "domain" | "logoSrc">,
+): string {
+  if (retailer.logoSrc) return retailer.logoSrc;
+  return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(retailer.domain)}&sz=128`;
 }
 
 const partnerAdsRetailers: Retailer[] = PARTNER_ADS_FEEDS.map((feed) => ({
@@ -84,6 +96,7 @@ const partnerAdsRetailers: Retailer[] = PARTNER_ADS_FEEDS.map((feed) => ({
   name: feed.merchant,
   domain: PARTNER_ADS_DOMAINS[feed.id],
   href: partnerAdsShopHref(feed.bannerId),
+  logoSrc: RETAILER_LOGO_OVERRIDES[feed.id],
 }));
 
 const adtractionRetailers: Retailer[] = ADTRACTION_FEEDS.map((feed) => ({
@@ -91,6 +104,7 @@ const adtractionRetailers: Retailer[] = ADTRACTION_FEEDS.map((feed) => ({
   name: feed.merchant,
   domain: ADTRACTION_DOMAINS[feed.id],
   href: adtractionShopHref(feed.feedUrl),
+  logoSrc: RETAILER_LOGO_OVERRIDES[feed.id],
 }));
 
 /** Alle katalog-partnere, sorteret A–Å. */
