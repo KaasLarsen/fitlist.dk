@@ -677,6 +677,7 @@ export const aftercareGuides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "bedste-romaskine-til-begyndere-2026",
       "bedste-romaskine-2026",
       "rens-vandtanken-paa-romaskine-2026",
       "bedste-stoejsvag-romaskine-2026",
@@ -1032,6 +1033,8 @@ export const aftercareGuides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "hjemmetraening-i-lejlighed-2026",
+      "plads-til-hjemmegym-2026",
       "bedste-traeningsmaatte-gulvbeskyttelse-home-gym-2026",
       "bedste-sjippetov-traeningsmaatte-lejlighed-2026",
       "bedste-stoejsvage-traeningsmaskiner-lejlighed-2026",

@@ -36,11 +36,32 @@ export const topicClusters: TopicCluster[] = [
     pillarSlug: "traeningsmaskiner-til-daarlig-ryg-eller-knae-2026",
     clusterSlugs: [
       "bedste-traeningsudstyr-til-seniorer-2026",
+      "traening-efter-50-2026",
+      "hjemmetraening-efter-60-2026",
       "bedste-knaevenlig-genoptraening-hjemme-2026",
       "bedste-crosstrainer-til-daarlige-knae-2026",
       "bedste-siddecykel-2026",
     ],
     categorySlug: "crosstrainer",
+  },
+  {
+    slug: "lejlighed-og-stoej",
+    title: "Lejlighed & støj",
+    description:
+      "Hjemmetræning i etagebyggeri: støjsvage maskiner, underlag, fold/kompakt og plads — bundet sammen omkring lejlighedsvenlig træning uden naboklager.",
+    pillarSlug: "hjemmetraening-i-lejlighed-2026",
+    clusterSlugs: [
+      "bedste-stoejsvage-traeningsmaskiner-lejlighed-2026",
+      "bedste-stoejsvag-motionscykel-lejlighed-2026",
+      "bedste-stoejsvag-loebebaand-lejlighed-2026",
+      "bedste-stoejsvag-romaskine-2026",
+      "bedste-stoejsvag-crosstrainer-2026",
+      "underlag-under-traeningsmaskiner-lejlighed-2026",
+      "bedste-foldbare-kompakte-traeningsmaskiner-2026",
+      "plads-til-hjemmegym-2026",
+      "home-gym-til-lille-vaerelse-10m2-2026",
+    ],
+    categorySlug: "motionscykel",
   },
   {
     slug: "saeson-og-start",

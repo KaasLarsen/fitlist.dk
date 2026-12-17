@@ -5,6 +5,7 @@ import { modelDuelGuides } from "@/lib/model-duel-guides";
 import { priceTierGuides } from "@/lib/price-tier-guides";
 import { problemSolverGuides } from "@/lib/problem-solver-guides";
 import { recoveryGuides } from "@/lib/recovery-guides";
+import { searchIntentGuides } from "@/lib/search-intent-guides";
 import { strengthClusterGuides } from "@/lib/strength-cluster-guides";
 
 export type GuideCriterion = {
@@ -553,6 +554,8 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "hjemmetraening-i-lejlighed-2026",
+      "plads-til-hjemmegym-2026",
       "bedste-sjippetov-traeningsmaatte-lejlighed-2026",
       "bedste-foldbare-kompakte-traeningsmaskiner-2026",
       "bedste-stoejsvag-romaskine-2026",
@@ -813,6 +816,8 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "hjemmetraening-i-lejlighed-2026",
+      "plads-til-hjemmegym-2026",
       "bedste-stoejsvage-traeningsmaskiner-lejlighed-2026",
       "bedste-loebebaand-2026",
       "bedste-gaabaand-2026",
@@ -1073,6 +1078,7 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "tabe-sig-paa-gaabaand-2026",
       "bedste-gaabaand-under-2500-kr-2026",
       "ascendic-essential-walking-pad-2026",
       "incline-loebebaand-eller-klassisk-2026",
@@ -1328,6 +1334,8 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "loebebaand-til-tunge-personer-2026",
+      "loebebaand-eller-motionscykel-2026",
       "saadan-smoerer-du-loebebaandet-2026",
       "underlag-under-traeningsmaskiner-lejlighed-2026",
       "bedste-loebebaand-under-4000-kr-2026",
@@ -1582,6 +1590,8 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "bedste-romaskine-til-begyndere-2026",
+      "romaskine-eller-motionscykel-2026",
       "4-ugers-program-til-romaskine-2026",
       "concept2-model-d-vs-masterfit-170-2026",
       "rens-vandtanken-paa-romaskine-2026",
@@ -1853,6 +1863,8 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "romaskine-eller-motionscykel-2026",
+      "loebebaand-eller-motionscykel-2026",
       "bedste-motionscykel-under-3000-kr-2026",
       "spinningcykel-motionscykel-eller-hometrainer-2026",
       "motionscykel-eller-spinningcykel-2026",
@@ -5972,6 +5984,8 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "traening-efter-50-2026",
+      "hjemmetraening-efter-60-2026",
       "traeningsmaskiner-til-daarlig-ryg-eller-knae-2026",
       "bedste-traeningselastikker-slyngetraener-2026",
       "bedste-siddecykel-2026",
@@ -8503,6 +8517,8 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "plads-til-hjemmegym-2026",
+      "hjemmetraening-i-lejlighed-2026",
       "bedste-foldbare-kompakte-traeningsmaskiner-2026",
       "ultimative-home-gym-budget-2026",
       "bedste-justerbare-haandvaegte-2026",
@@ -8713,6 +8729,7 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "tabe-sig-paa-gaabaand-2026",
       "bedste-gaabaand-2026",
       "bedste-loebebaand-2026",
       "bedste-romaskine-2026",
@@ -16005,6 +16022,7 @@ export const guides: Guide[] = [
   ...strengthClusterGuides,
   ...longTailGuides,
   ...problemSolverGuides,
+  ...searchIntentGuides,
   ...aftercareGuides,
   ...modelDuelGuides,
 ];
