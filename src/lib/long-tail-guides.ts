@@ -826,4 +826,475 @@ export const longTailGuides: Guide[] = [
       "bedste-foldbare-kompakte-traeningsmaskiner-2026",
     ],
   },
+  {
+    slug: "bedste-foldbar-crosstrainer-2026",
+    title: "Bedste foldbar crosstrainer 2026",
+    metaTitle:
+      "Foldbar / sammenklappelig crosstrainer 2026 – Guide med live priser",
+    excerpt:
+      "Sammenklappelig elliptisk træning til lejlighed: ægte fold vs. kompakt footprint — plus fire anbefalinger med live priser.",
+    metaDescription:
+      "Bedste foldbar / sammenklappelig crosstrainer 2026. Odin C800 og ærlige alternativer, når gulvet skal frigives — med live priser fra danske partnere.",
+    categorySlug: "crosstrainer",
+    intentSlug: "plads",
+    tldrPicks: [
+      { productId: "odin-c800-fold", label: "Bedst foldbar" },
+      { productId: "odin-c200-fold-alt", label: "Bedst kompakt uden fold" },
+      { productId: "crosstrainer-2i1-fold-alt", label: "Billigste plads-hack" },
+    ],
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    intro:
+      "Søger du “foldbar crosstrainer” eller “sammenklappelig crosstrainer”, er pointen næsten altid den samme: elliptisk træning uden at miste stuen permanent. Ægte foldbare crosstrainere er færre end foldbare løbebånd og romaskiner — i de danske feeds er Odin C800 den klare fold-model. Denne guide skiller ægte fold fra “kompakt footprint”, fortæller dig, hvornår fold er pengene værd, og giver fire konkrete køb med live priser. Ren budget uden fold-krav: Bedste billige crosstrainer 2026. Ren plads uden fold-marketing: Bedste kompakt crosstrainer 2026.",
+    criteria: [
+      {
+        title: "Ægte fold vs. kompakt — ikke det samme",
+        description:
+          "Foldbar betyder, at maskinen kan klappes/rejses, så gulvet frigives efter pas. Kompakt betyder en kortere ramme, der stadig står fremme. Mange “plads-venlige” modeller er kun kompakte. Køb fold, når du har en rutine for at folde — ellers er C200-klassen ærligere.",
+      },
+      {
+        title: "Vægt og greb efter træning",
+        description:
+          "En foldbar crosstrainer er tungere end et gåbånd. Tjek hjul, greb og om én person realistisk kan folde den, når du er træt. En fold, du aldrig bruger, er spildt merpris.",
+      },
+      {
+        title: "Mål folded dimensions — ikke kun “foldbar” i titlen",
+        description:
+          "Spørg shoppen om mål i foldet tilstand, og mål dit opbevaringssted (skab, gang, langs væg). Armenes radius i brug gælder stadig, også på fold-modeller.",
+      },
+      {
+        title: "Stabilitet i brug > hængsel i marketing",
+        description:
+          "Hængsler og låse må ikke gøre maskinen vaklende under pas. Magnetmodstand, vater og måtte er stadig det, der redder naboerne — se også Bedste støjsvage crosstrainer 2026.",
+      },
+      {
+        title: "2-i-1 er et plads-hack — ikke ægte fold",
+        description:
+          "Billige 2-i-1-maskiner sparer gulv, men ofrer typisk stabilitet. Fine til at teste vanen; dårlige som erstatning for en dedikeret fold-ellipse, hvis du træner ofte.",
+      },
+      {
+        title: "Når du hellere skal vælge noget andet",
+        description:
+          "Skal maskinen forsvinde helt under sofaen? Gåbånd vinder. Skal den rejses lodret efter brug med mere helkrop? Foldbar romaskine. Crosstraineren vinder på stående, skånsom helkrop — med fold-kompromis.",
+      },
+    ],
+    products: [
+      {
+        id: "odin-c800-fold",
+        name: "Odin C800 Foldbar Crosstrainer",
+        badge: "Bedst foldbar",
+        summary:
+          "Den eksplicit foldbare Odin-ellipse i feedet: mere maskine end C200, og gulvet kan frigives, når du faktisk folder efter pas. Live pris hos Apuls.",
+        rating: 4.6,
+        pros: [
+          "Ægte foldbar — ikke kun “kompakt”",
+          "Stabil Odin-hjemmelinje",
+          "Magnetisk træning",
+          "Match til små rum med ryd-op-rutine",
+        ],
+        cons: [
+          "Markant dyrere end entry",
+          "Fold skal bruges — ellers spild",
+          "Tungere at håndtere end et gåbånd",
+        ],
+        specs: [
+          { label: "Feature", value: "Foldbar / sammenklappelig" },
+          { label: "Segment", value: "Øvre mid" },
+          { label: "Partner", value: "Apuls.dk" },
+        ],
+        feedProductId: "Apuls.dk:12800",
+      },
+      {
+        id: "odin-c200-fold-alt",
+        name: "Odin C200 Crosstrainer",
+        badge: "Bedst kompakt uden fold",
+        summary:
+          "Når du vil have elliptisk træning billigere end C800, og et fast hjørne er ok. Mindre permanente footprint — men den foldes typisk ikke fladt.",
+        rating: 4.5,
+        pros: [
+          "Komprimeret footprint til små rum",
+          "Skarp pris ift. fold-klassen",
+          "Ledvenlig cardio uden løbestød",
+          "Ærligt alternativ, hvis fold-rutinen er usikker",
+        ],
+        cons: [
+          "Ikke ægte foldbar som C800",
+          "Arme/pedaler kræver stadig svingplads",
+          "Tjek skridtlængde hvis du er høj",
+        ],
+        specs: [
+          { label: "Opbevaring", value: "Hjørne / kompakt footprint" },
+          { label: "Segment", value: "Budget / hjemme" },
+          { label: "Partner", value: "Apuls.dk" },
+        ],
+        feedProductId: "Apuls.dk:12748",
+      },
+      {
+        id: "crosstrainer-2i1-fold-alt",
+        name: "Crosstrainer billig (2 i 1)",
+        badge: "Billigste plads-hack",
+        summary:
+          "Når budget og gulv vejer lige, og du accepterer kompromis på stabilitet for at få elliptisk træning ind i et lille hjem.",
+        rating: 4.4,
+        pros: [
+          "Sparet footprint",
+          "Lav indgangspris",
+          "Relevant i små hjem",
+          "Nem indgang til disciplinen",
+        ],
+        cons: [
+          "Ikke ægte foldbar midrange",
+          "Mindre stabilitet end dedikerede modeller",
+          "Opgrader, når vanen er beviselig",
+        ],
+        specs: [
+          { label: "Type", value: "2-i-1 / kompakt" },
+          { label: "Segment", value: "Budget / plads" },
+          { label: "Partner", value: "Billig-fitness.dk" },
+        ],
+        feedProductId: "Billig-fitness.dk:42506598514859",
+      },
+      {
+        id: "titan-c35-fold-alt",
+        name: "Titan Life C35 Crosstrainer",
+        badge: "Lav indstigning uden fold",
+        summary:
+          "Dedikeret entry med lav indstigning — mindre end midrange, mere “rigtig” maskine end mange 2-i-1’ere. Planlæg et fast hjørne; den er ikke C800-fold.",
+        rating: 4.5,
+        pros: [
+          "Lav indstigning",
+          "Magnetisk entry",
+          "Fri fragt hos partner",
+          "God til lejlighed uden fold-budget",
+        ],
+        cons: [
+          "Står permanent — planlæg hjørne",
+          "Ikke foldbar",
+          "Mål armsving før køb",
+        ],
+        specs: [
+          { label: "Feature", value: "Lav indstigning" },
+          { label: "Segment", value: "Budget" },
+          { label: "Partner", value: "HomeX.dk" },
+        ],
+        feedProductId: "HomeX.dk:2792",
+      },
+    ],
+    howToChoose:
+      "Skal gulvet frigives efter hvert pas, og budgettet rækker? Odin C800. Vil du have elliptisk træning billigere og acceptere et fast hjørne? Odin C200 eller Titan C35. Absolut laveste pris/plads-hack? 2-i-1 — og planlæg opgradering. Skal maskinen under sofaen? Vælg gåbånd i stedet. Shop via “Se pris”, eller browse Crosstrainer → Kompakt.",
+    learningSections: [
+      {
+        heading: "Hvorfor “sammenklappelig crosstrainer” er sjælden",
+        paragraphs: [
+          "En ellipse har pedalarme, svinghjul og en ramme, der skal være stabil under belastning. Det er sværere at folde end et walking pad eller en romaskine-skinne. Derfor er ægte fold-modeller færre — og dyrere — i danske shops.",
+          "Når annoncen siger “pladsbesparende”, så læs om den er foldbar, eller bare kompakt. Det er to forskellige køb.",
+        ],
+      },
+      {
+        heading: "Fold-rutinen er produktet",
+        paragraphs: [
+          "C800-klassen vinder kun, hvis du folder den. Ellers har du betalt merpris for hængsler, du ignorerer — og så havde C200 eller C35 været det klogere køb.",
+          "Planlæg hvor den foldede maskine står, før du klikker køb. En fold i midten af gangen er ikke en sejr.",
+        ],
+      },
+      {
+        heading: "Foldbar crosstrainer vs. gåbånd vs. romaskine",
+        paragraphs: [
+          "Gåbånd: mindst footprint efter brug, bedst under sofa. Romaskine: ofte lodret stuvning, mere helkrop siddende. Foldbar crosstrainer: stående, skånsom helkrop — med tungere fold end de to andre.",
+          "Vælg bevægelsen, du laver tre gange om ugen, ikke kun det, der lyder bedst i søgefeltet. Se også Romaskine eller crosstrainer? og Bedste foldbare & kompakte træningsmaskiner.",
+        ],
+      },
+      {
+        heading: "Typiske fejl",
+        paragraphs: [
+          "At købe “foldbar” uden at tjekke folded dimensions. At ignorere armsving i brug. At droppe måtte, fordi “den alligevel foldes væk”. At vælge 2-i-1 til daglig hård interval.",
+          "Omvendt: at afvise C800, fordi den er dyrere — hvis fold er det eneste, der gør vanen mulig i din bolig.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Hvilken foldbar / sammenklappelig crosstrainer er bedst?",
+        answer:
+          "I vores partnerfeeds er Odin C800 den klare ægte fold-model. Har du ikke fold-budget, vælg kompakt C200 eller Titan C35 — og vær ærlig om, at de står fremme.",
+      },
+      {
+        question: "Er der forskel på foldbar og kompakt crosstrainer?",
+        answer:
+          "Ja. Foldbar kan klappes, så gulvet frigives. Kompakt fylder mindre permanent, men står typisk stadig fremme. Se Bedste kompakt crosstrainer 2026 for den anden vinkel.",
+      },
+      {
+        question: "Kan en crosstrainer gemmes under sofaen?",
+        answer:
+          "Næsten aldrig. Selv foldbare modeller er for høje/tunge til sofa-under. Til under-møbel: gåbånd. Til lodret stuvning: ofte romaskine.",
+      },
+      {
+        question: "Er 2-i-1 det samme som foldbar?",
+        answer:
+          "Nej. 2-i-1 sparer footprint, men er sjældent en ægte midrange-fold. Brug den til at teste vanen — ikke som erstatning for C800, hvis du træner ofte.",
+      },
+      {
+        question: "Foldbar crosstrainer eller foldbar romaskine?",
+        answer:
+          "Crosstrainer til stående, skånsom helkrop. Romaskine til siddende træk og ofte nemmere lodret opbevaring. Læs Romaskine eller crosstrainer? før du beslutter dig.",
+      },
+      {
+        question: "Hvordan ser jeg live priser?",
+        answer:
+          "Klik “Se pris” på anbefalingerne, eller browse Crosstrainer → Kompakt for flere plads-venlige feed-tilbud.",
+      },
+    ],
+    relatedSlugs: [
+      "bedste-crosstrainer-2026",
+      "bedste-kompakt-crosstrainer-2026",
+      "bedste-billig-crosstrainer-2026",
+      "bedste-stoejsvag-crosstrainer-2026",
+      "bedste-crosstrainer-til-daarlige-knae-2026",
+      "bedste-foldbare-kompakte-traeningsmaskiner-2026",
+      "bedste-foldbar-romaskine-2026",
+      "romaskine-eller-crosstrainer-2026",
+      "home-gym-til-lille-vaerelse-10m2-2026",
+      "bedste-gaabaand-2026",
+    ],
+  },
+  {
+    slug: "bedste-weight-stack-multitraener-2026",
+    title: "Bedste weight stack / multitræner 2026",
+    metaTitle:
+      "Weight stack maskiner & multitræner 2026 – Vægtstak-guide",
+    excerpt:
+      "Vægtstak-maskiner til hjemmet: multistation vs. kabeltårn vs. functional trainer — plus fire anbefalinger med live priser.",
+    metaDescription:
+      "Bedste weight stack / multitræner 2026. Sådan vælger du vægtstak-maskine: home gym, kabeltårn eller Smith — med live priser fra danske partnere.",
+    categorySlug: "styrkemaskiner",
+    intentSlug: "multistation",
+    tldrPicks: [
+      { productId: "ws-valhalla-100", label: "Bedst samlet weight stack" },
+      { productId: "ws-kabel-71", label: "Bedst kompakt kabeltårn" },
+      { productId: "ws-titan-75", label: "Bedste midrange-alternativ" },
+    ],
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    intro:
+      "“Weight stack maskiner” og “multitræner” er den søgning, folk bruger, når de vil have styrede kabel- og maskinøvelser med stiftpin i en vægtstak — uden at læsse skiver til hver sæt. I danske shops hedder det typisk multistation, home gym, kabeltårn eller functional trainer. Denne guide skiller typerne ad, forklarer stakstørrelse og loftshøjde, og peger på fire konkrete køb med live priser. Vil du dykke lige ind i home gym-modellerne? Se Bedste multistation / Home Gym 2026. Ren kabelvæg? Bedste vægmonteret kabeltårn 2026. (Brand-søgninger som NPoint lander ofte i samme kategori — vi anbefaler ud fra feedede modeller, ikke et bestemt center-brand uden lager i vores partnere.)",
+    criteria: [
+      {
+        title: "Hvad “weight stack” egentlig er",
+        description:
+          "En vægtstak er plader med en pin: du vælger belastning på sekunder. Det er pointen ift. plate load (egne skiver) og frivægte. Multitræner / multistation = typisk én station med flere kabel- og presse-stationer på samme stak (eller flere stakke).",
+      },
+      {
+        title: "Multistation vs. kabeltårn vs. Smith",
+        description:
+          "Multistation/home gym: bredest øvelsespalette i én maskine. Kabeltårn: mere kompakt, fokus på pulls/presses med kabel. Smith-multistation: tilføjer guidet barbell — dyrere og højere. Vælg efter det, du vil træne tre gange om ugen — ikke efter brochure-øvelsesantal.",
+      },
+      {
+        title: "Stakstørrelse: 67 → 100 → 144 kg",
+        description:
+          "67–75 kg er fin indgang. 100 kg er sweet spot for de fleste, der træner jævnligt i flere år. 144 kg (+ Smith) er til tungere progression og længere levetid, før stakken er maxed. Køb ikke “størst” uden loft og gulvplads.",
+      },
+      {
+        title: "Loftshøjde er dealbreakeren",
+        description:
+          "Lat pulldown og høje tårne spiser centimetre. Mål gulv til laveste punkt (bjælker, rør). Lavt loft? Lavere home gym, kabeltårn — eller rack + frivægte. Se også Hvor højt loft skal der være til squat rack.",
+      },
+      {
+        title: "Footprint og levering",
+        description:
+          "En weight stack-maskine er et møbel. Mål bredde/dybde, døråbninger og om den skal skilles ad ind. Læg plads foran til kabler og bænk. Garage/kælder: Multistation til garage og kælder.",
+      },
+      {
+        title: "Hvornår frivægte vinder alligevel",
+        description:
+          "Vil du squat/bænke tungt med stang, og teknikken er der? Rack + bænk + skiver giver ofte mere progression for pengene. Weight stack vinder, når du vil have guidede kabler, hurtige skift og mindre teknikkrav.",
+      },
+    ],
+    products: [
+      {
+        id: "ws-valhalla-100",
+        name: "Odin Valhalla Home Gym Multistation 100 kg",
+        badge: "Bedst samlet weight stack",
+        summary:
+          "Sweet spot for de fleste “weight stack / multitræner”-køb: 100 kg stak, bred øvelsespalette, uden at hoppe helt op i Smith 144 kg.",
+        rating: 4.8,
+        pros: [
+          "100 kg stak — holder længere end 67 kg",
+          "Klassisk home gym / multitræner-setup",
+          "Hurtige pin-skift uden skiver",
+          "God balance pris/øvelser/plads",
+        ],
+        cons: [
+          "Kræver loftshøjde — mål før køb",
+          "Fylder som et stort møbel",
+          "Ikke Smith-funktion",
+        ],
+        specs: [
+          { label: "Vægtstak", value: "100 kg" },
+          { label: "Type", value: "Multistation / home gym" },
+          { label: "Brand", value: "Odin Valhalla" },
+          { label: "Partner", value: "Apuls.dk" },
+        ],
+        feedProductId: "Apuls.dk:15327",
+      },
+      {
+        id: "ws-kabel-71",
+        name: "Odin Valhalla Kabeltårn 71 kg",
+        badge: "Bedst kompakt kabeltårn",
+        summary:
+          "Når du vil have weight stack til lat/row/cable uden en fuld dual-station midt i rummet. 71 kg pin-stak — sweet spot til de fleste hjem.",
+        rating: 4.8,
+        pros: [
+          "Vægtstak med hurtige skift",
+          "Kompakt ift. fuld multistation",
+          "Dækker de vigtigste kabel-øvelser",
+          "Nemmere footprint end home gym",
+        ],
+        cons: [
+          "71 kg er loft for meget stærke brugere",
+          "Ikke en fuld dual functional trainer",
+          "Kræver stadig plads foran til bevægelse",
+        ],
+        specs: [
+          { label: "Vægtstak", value: "71 kg" },
+          { label: "Type", value: "Kabeltårn" },
+          { label: "Brand", value: "Odin Valhalla" },
+          { label: "Partner", value: "Apuls.dk" },
+        ],
+        feedProductId: "Apuls.dk:15959",
+      },
+      {
+        id: "ws-titan-75",
+        name: "TITAN LIFE Home Gym II (75 kg)",
+        badge: "Bedste midrange-alternativ",
+        summary:
+          "Weight stack uden Odin-navnet: 75 kg, fri fragt hos partner, solid “én station”-multitræner til jævnlig brug.",
+        rating: 4.4,
+        pros: [
+          "75 kg stak — midt mellem 67 og 100",
+          "TITAN LIFE med fri fragt",
+          "Klar home gym uden Smith-kompleksitet",
+          "God til kabel-fokuseret træning",
+        ],
+        cons: [
+          "Stadig loft- og pladskrævende",
+          "Ikke 100+ kg til tung progression",
+          "Tjek øvelsesliste vs. dine mål",
+        ],
+        specs: [
+          { label: "Vægtstak", value: "75 kg" },
+          { label: "Type", value: "Home gym / multitræner" },
+          { label: "Brand", value: "TITAN LIFE" },
+          { label: "Partner", value: "HomeX.dk" },
+        ],
+        feedProductId: "HomeX.dk:2759",
+      },
+      {
+        id: "ws-ragnarok-144",
+        name: "Odin Ragnarok Smith Rack Multistation 144 kg",
+        badge: "Tungst stak + Smith",
+        summary:
+          "Når weight stack skal række i årevis, og du også vil have guidet squat/bænk: 144 kg + Smith. Til seriøst hjemmebrug med loft og budget.",
+        rating: 4.3,
+        pros: [
+          "144 kg vægtstak — lang levetid",
+          "Smith + kabel i én station",
+          "Bredere øvelsesfrihed end ren home gym",
+          "Odin Ragnarok-platform",
+        ],
+        cons: [
+          "Dyr og tung at få på plads",
+          "Kræver mere loft og gulvplads",
+          "Overkill for rene begyndere",
+        ],
+        specs: [
+          { label: "Vægtstak", value: "144 kg" },
+          { label: "Type", value: "Smith rack multistation" },
+          { label: "Brand", value: "Odin Ragnarok" },
+          { label: "Partner", value: "Apuls.dk" },
+        ],
+        feedProductId: "Apuls.dk:15331",
+      },
+    ],
+    howToChoose:
+      "Vil have klassisk multitræner/home gym med stak der holder? Valhalla 100 kg. Vil have weight stack mere kompakt? Valhalla Kabeltårn 71 kg. TITAN midt imellem? Home Gym II 75 kg. Tung stak + Smith? Ragnarok 144 kg. Mål loft først. Dybere modelvalg: Bedste multistation 2026. Shop via “Se pris”.",
+    learningSections: [
+      {
+        heading: "Weight stack vs. plate load vs. frivægte",
+        paragraphs: [
+          "Weight stack: pin, hurtigt skift, begyndervenligt loft. Plate load: egne skiver på maskinen — mere progression, mere rod. Frivægte + rack: mest atletisk frihed, mere teknik.",
+          "Søger du “weight stack maskiner”, er stak-modellen pointen. Har du allerede olympiske skiver, overvej plate load-kabeltårn eller rack i stedet.",
+        ],
+      },
+      {
+        heading: "Hvad “multitræner” betyder i danske shops",
+        paragraphs: [
+          "Ordet bruges løst om alt fra lille kabelstation til fuld home gym. Kig efter: vægtstak (kg), antal stakke, loftshøjde, og om der er Smith. Ignorer “50+ øvelser”, indtil de vigtige pulls/presses er dækket.",
+          "Brand-søgninger (fx NPoint) peger ofte på samme type maskine: styret vægtstak til hjemme-/centerbrug. Vi anbefaler modeller, der faktisk ligger i vores partnerfeeds med live pris.",
+        ],
+      },
+      {
+        heading: "Multistation eller bare et kabeltårn?",
+        paragraphs: [
+          "Multistation, hvis du vil have mange guidede stationer i ét møbel. Kabeltårn, hvis lat/row/cable er 80 % af brugen, og gulvet er knapt. Functional trainer dual, hvis to uafhængige træk er et must — se kabeltårn-guiden.",
+          "Garage/kælder med kulde og loft-issues: Multistation til garage og kælder.",
+        ],
+      },
+      {
+        heading: "Typiske fejl",
+        paragraphs: [
+          "At ignorere loftshøjde. At købe mindste stak “for at spare” og vokse fra den på seks måneder. At købe Smith 144 kg til et lille soveværelse. At forvente center-brands uden at tjekke, om de overhovedet sælges via danske affiliate-feeds.",
+          "Omvendt: at droppe weight stack helt, selvom du hader at læsse skiver — så er pin-stakken netop købet.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Hvad er en weight stack maskine?",
+        answer:
+          "En styrkemaskine med vægtstak og pin: du vælger belastning uden at læsse skiver. Multistationer, kabeltårne og mange functional trainers er weight stack-maskiner.",
+      },
+      {
+        question: "Hvad er en multitræner?",
+        answer:
+          "I praksis det samme som en multistation / home gym: én maskine med flere kabel- og presse-stationer, typisk på vægtstak. Se anbefalingerne ovenfor og Bedste multistation 2026.",
+      },
+      {
+        question: "Hvilken weight stack / multitræner er bedst til hjemmet?",
+        answer:
+          "Til de fleste: Odin Valhalla 100 kg. Til mere kompakt kabelarbejde: Valhalla Kabeltårn 71 kg. Til TITAN-alternativ: Home Gym II 75 kg. Til tung stak + Smith: Ragnarok 144 kg.",
+      },
+      {
+        question: "Har I NPoint styrkemaskiner?",
+        answer:
+          "Ikke som dedikeret modelguide i vores nuværende partnerfeeds. NPoint-søgninger matcher typisk samme behov som weight stack / multitræner — brug denne guide og Bedste multistation 2026 til at vælge en feedet model med live pris.",
+      },
+      {
+        question: "Hvor stor vægtstak skal jeg have?",
+        answer:
+          "67–75 kg til begynder/indgang. 100 kg til de fleste, der træner jævnligt i flere år. 144 kg, hvis du vil have lang levetid og evt. Smith — og har loft/budget.",
+      },
+      {
+        question: "Weight stack eller squat rack?",
+        answer:
+          "Weight stack til guidede kabler og hurtige skift. Squat rack til frie squats/bænk med stang. Mange ender med begge over tid — start med det, du bruger tre gange om ugen. Se Bedste power rack & squat rack 2026.",
+      },
+      {
+        question: "Hvordan ser jeg live priser?",
+        answer:
+          "Klik “Se pris” på anbefalingerne, eller filtrér Styrkemaskiner → Multistation / Kabeltårn for flere feed-tilbud.",
+      },
+    ],
+    relatedSlugs: [
+      "bedste-multistation-2026",
+      "multistation-til-garage-kaelder-2026",
+      "bedste-vaegmonteret-kabeltaarn-2026",
+      "bedste-styrkemaskiner-2026",
+      "bedste-power-rack-squat-rack-2026",
+      "stram-kabler-paa-multistation-2026",
+      "komplet-hjemmegym-under-15000-kr-2026",
+      "bedste-justerbar-traeningsbaenk-2026",
+      "squat-rack-til-lavt-loft-2026",
+      "loftshoejde-til-squat-rack-2026",
+    ],
+  },
 ];

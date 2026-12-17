@@ -25,6 +25,8 @@ export const topicClusters: TopicCluster[] = [
       "loftshoejde-til-squat-rack-2026",
       "komplet-hjemmegym-under-10000-kr-2026",
       "bedste-traeningsmaatte-gulvbeskyttelse-home-gym-2026",
+      "bedste-weight-stack-multitraener-2026",
+      "bedste-multistation-2026",
     ],
     categorySlug: "styrkemaskiner",
   },

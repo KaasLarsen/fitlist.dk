@@ -156,6 +156,16 @@ const GUIDE_LINK_ALIASES: Record<string, string[]> = {
     "Bedste kompakt crosstrainer 2026",
     "Bedste kompakte crosstrainer 2026",
   ],
+  "bedste-foldbar-crosstrainer-2026": [
+    "Bedste foldbar crosstrainer 2026",
+    "foldbar crosstrainer",
+    "sammenklappelig crosstrainer",
+  ],
+  "bedste-weight-stack-multitraener-2026": [
+    "Bedste weight stack / multitræner 2026",
+    "weight stack maskiner",
+    "multitræner",
+  ],
   "romaskine-eller-crosstrainer-2026": [
     "Romaskine eller crosstrainer",
     "Romaskine eller crosstrainer? Sådan vælger du i 2026",

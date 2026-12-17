@@ -835,16 +835,17 @@ export const guides: Guide[] = [
   {
     slug: "bedste-gaabaand-2026",
     title: "Bedste gåbånd 2026",
+    metaTitle: "Gåbånd bedst i test 2026 – Walking pad guide med live priser",
     excerpt:
       "Walking pad til kontor og hjem: støj, stigning, fold og fire anbefalinger med aktuelle priser — til dig der går, ikke sprinter.",
     metaDescription:
-      "Find det bedste gåbånd (walking pad) i 2026. Guide til under-desk brug, støj, stigning og fold — plus fire anbefalede modeller med live priser fra danske webshops.",
+      "Gåbånd bedst i test 2026 (walking pad). Under-desk, støj, stigning og fold — fire anbefalede modeller med live priser fra danske webshops.",
     categorySlug: "loebebaand",
     intentSlug: "gaabaand",
     publishedAt: "2026-11-04",
-    updatedAt: "2026-11-04",
+    updatedAt: "2026-12-17",
     intro:
-      "Gåbånd — også kaldet walking pad — er eksploderet som hjemme- og kontorcardio: du går, mens du svarer mails, ser serier eller holder møder stående. Det er ikke et mini-løbebånd til intervaller. Det er et lavt, kompakt bånd bygget til gang, plads og hverdag. Denne guide er skrevet til den søgning: hvad der faktisk betyder noget (højde under skrivebord, støj til naboer, stigning i stedet for fart), fire konkrete modeller med shop-links, og klare svar på, hvornår du i stedet skal have et rigtigt løbebånd.",
+      "Gåbånd — også kaldet walking pad — er eksploderet som hjemme- og kontorcardio: du går, mens du svarer mails, ser serier eller holder møder stående. Det er ikke et mini-løbebånd til intervaller. Det er et lavt, kompakt bånd bygget til gang, plads og hverdag. Denne “gåbånd bedst i test”-guide er skrevet til den søgning: hvad der faktisk betyder noget (højde under skrivebord, støj til naboer, stigning i stedet for fart), fire konkrete modeller med shop-links, og klare svar på, hvornår du i stedet skal have et rigtigt løbebånd.",
     criteria: [
       {
         title: "Gang — ikke løb",
@@ -1037,9 +1038,9 @@ export const guides: Guide[] = [
     ],
     faqs: [
       {
-        question: "Hvilket gåbånd er bedst i 2026?",
+        question: "Hvilket gåbånd er bedst i test 2026?",
         answer:
-          "Til allround kontor/hjem: TITAN LIFE Walking W10. Til budget: WorkWalk Classic. Til mere intensitet: walking pad med 15 % stigning. Til fold + stejl hældning: foldbart pad med op til 40 % stigning.",
+          "Til allround kontor/hjem: TITAN LIFE Walking W10. Til budget: WorkWalk Classic. Til mere intensitet: walking pad med 15 % stigning. Til fold + stejl hældning: foldbart pad med op til 40 % stigning. Det er vores “gåbånd bedst i test”-kort — vælg efter desk vs. stue, ikke kun efter badge.",
       },
       {
         question: "Hvad er forskellen på gåbånd og walking pad?",
@@ -1088,6 +1089,7 @@ export const guides: Guide[] = [
       "bedste-loebebaand-under-4000-kr-2026",
       "bedste-motionscykel-2026",
       "bedste-crosstrainer-2026",
+      "velorafit-foldbart-loebebaand-2026",
     ],
   },
   {
@@ -1617,15 +1619,17 @@ export const guides: Guide[] = [
   {
     slug: "bedste-motionscykel-2026",
     title: "Bedste motionscykel 2026",
+    metaTitle:
+      "Bedste motionscykel 2026 – Kondicykel, spinning eller airbike?",
     excerpt:
       "Kondicykel, spinning eller airbike? Sådan vælger du — plus fire anbefalinger med aktuelle priser fra danske webshops.",
     metaDescription:
-      "Find den bedste motionscykel til hjemmet i 2026. Guide til kondicykel vs. spinning, støj og budget — plus fire anbefalede modeller med live priser.",
+      "Bedste motionscykel 2026 til hjemmet. Kondicykel vs. spinning vs. airbike, støj og budget — fire anbefalede modeller med live priser fra danske partnere.",
     categorySlug: "motionscykel",
     publishedAt: "2026-11-04",
-    updatedAt: "2026-11-04",
+    updatedAt: "2026-12-17",
     intro:
-      "En motionscykel er en af de mest skånsomme måder at få kondition hjemme — knæene belastes mindre end på løbebånd, og du kan træne med podcast i ørerne uden at vække hele opgangen. Men “motionscykel” dækker over kondicykler, spinningcykler og airbikes med vidt forskellige formål. Denne guide hjælper dig med at vælge type først, og derefter fire konkrete modeller med shop-links til vores partnere.",
+      "En motionscykel er en af de mest skånsomme måder at få kondition hjemme — knæene belastes mindre end på løbebånd, og du kan træne med podcast i ørerne uden at vække hele opgangen. Men “bedste motionscykel” dækker over kondicykler, spinningcykler og airbikes med vidt forskellige formål. Denne guide hjælper dig med at vælge type først, og derefter fire konkrete modeller med shop-links til vores partnere. Til Zwift/smart: se Bedste cykel til Zwift 2026. Til ren spin: Bedste spinningcykel 2026.",
     criteria: [
       {
         title: "Kondicykel, spinning eller airbike?",
@@ -1827,6 +1831,11 @@ export const guides: Guide[] = [
           "Til skånsomhed og støj: ofte ja. Til løbespecifik træning: nej. Det afhænger af dit mål. Mange bør vælge den maskine, de realistisk bruger tre gange om ugen.",
       },
       {
+        question: "Hvilken motionscykel er bedst i 2026?",
+        answer:
+          "Det afhænger af typen: til stille zone-2 er en magnetkondicykel (fx Titan LIFE B35/B56) det rigtige “bedste motionscykel”-svar. Til intervaller: se Bedste spinningcykel 2026. Til Zwift: Bedste cykel til Zwift 2026 / Bedste hometrainer 2026. Vælg type først — derefter model.",
+      },
+      {
         question: "Hvad er forskellen på kondicykel og spinningcykel?",
         answer:
           "Kondicykel er typisk mere komfortabel og støjsvag til længere pas. Spinning har tungere svinghjul og mere aggressiv position til intervaller og hold-agtig træning. Går du specifikt efter spinning, læs Bedste spinningcykel 2026.",
@@ -1834,7 +1843,7 @@ export const guides: Guide[] = [
       {
         question: "Hvad med smartcykel / Zwift?",
         answer:
-          "Vil du have Bluetooth, app-styret modstand og Zwift/Kinomap, er det en anden købsbeslutning end en klassisk kondicykel. Se Bedste smartcykler 2026 og Bedste cykel til Zwift 2026.",
+          "Vil du have Bluetooth, app-styret modstand og Zwift/Kinomap, er det en anden købsbeslutning end en klassisk kondicykel. Se Bedste smartcykler 2026 og Bedste cykel til Zwift 2026 — plus Odin S1000 Spinningcykel — modelguide 2026 til spin-smart indgang.",
       },
       {
         question: "Hvad med airbike / Assault Bike?",
@@ -1879,21 +1888,23 @@ export const guides: Guide[] = [
       "titan-life-b35-motionscykel-2026",
       "ascendic-8001-foldbar-motionscykel-2026",
       "titan-life-s72-spinningcykel-2026",
+      "odin-s1000-spinningcykel-2026",
     ],
   },
   {
     slug: "bedste-spinningcykel-2026",
     title: "Bedste spinningcykel 2026",
+    metaTitle: "Bedste spinningcykel 2026 – Spin bike test til hjemmet",
     excerpt:
       "Spin bike til hjemmet: svinghjul, saddel, støj og fire Titan LIFE-anbefalinger med aktuelle priser.",
     metaDescription:
-      "Find den bedste spinningcykel til hjemmet i 2026. Guide til svinghjul, pasform og støj — plus fire Titan LIFE spin bikes med live priser fra danske partnere.",
+      "Bedste spinningcykel 2026 / spinningcykel test til hjemmet. Svinghjul, pasform og støj — fire Titan LIFE spin bikes med live priser. Smart/Zwift? Se Odin S1000.",
     categorySlug: "motionscykel",
     intentSlug: "spinning",
     publishedAt: "2026-11-04",
-    updatedAt: "2026-11-04",
+    updatedAt: "2026-12-17",
     intro:
-      "En spinningcykel (spin bike) er bygget til intervaller, sved og den aggressive hold-følelse — ikke til at sidde oprejst og se nyheder i en time. Tungt svinghjul, sporty position og direkte feedback. Denne guide er til dig, der ved (eller tror), at du vil spinne hjemme: hvad der betyder noget, fire konkrete Titan LIFE-modeller med shop-links, og hvornår du i stedet skal vælge en almindelig kondicykel.",
+      "En spinningcykel (spin bike) er bygget til intervaller, sved og den aggressive hold-følelse — ikke til at sidde oprejst og se nyheder i en time. Tungt svinghjul, sporty position og direkte feedback. Denne spinningcykel-test er til dig, der ved (eller tror), at du vil spinne hjemme: hvad der betyder noget, fire konkrete Titan LIFE-modeller med shop-links, og hvornår du i stedet skal vælge en almindelig kondicykel — eller en Zwift-klar S1000.",
     criteria: [
       {
         title: "Spinning vs. kondicykel",
@@ -2083,9 +2094,9 @@ export const guides: Guide[] = [
     ],
     faqs: [
       {
-        question: "Hvilken spinningcykel er bedst til hjemmet?",
+        question: "Hvilken spinningcykel er bedst i test til hjemmet?",
         answer:
-          "Til allround: Titan LIFE S72. Til budget: S11. Til midrange: S62. Til premium i samme serie: S96. Alle fire er live hos vores partnere med aktuelle priser via “Se pris”.",
+          "Til allround: Titan LIFE S72 (se også modelguiden). Til budget: S11. Til midrange: S62. Til premium i samme serie: S96. Vil du have Zwift/Kinomap på spin: Odin S1000. Alle klassiske S-modeller har “Se pris” live hos partnerne.",
       },
       {
         question: "Er spinningcykel godt for begyndere?",
@@ -2095,7 +2106,7 @@ export const guides: Guide[] = [
       {
         question: "Skal min spinningcykel kunne Zwift?",
         answer:
-          "Kun hvis du faktisk vil bruge Zwift eller lignende. Ellers betaler du for elektronik, du ikke åbner. Vil du have app-styring, se Bedste cykel til Zwift 2026.",
+          "Kun hvis du faktisk vil bruge Zwift eller lignende. Ellers betaler du for elektronik, du ikke åbner. Vil du have app-styring, se Bedste cykel til Zwift 2026 og Odin S1000 Spinningcykel — modelguide 2026.",
       },
       {
         question: "Hvor tungt skal svinghjulet være?",
@@ -2433,15 +2444,17 @@ export const guides: Guide[] = [
   {
     slug: "bedste-cykel-til-zwift-2026",
     title: "Bedste cykel til Zwift 2026",
+    metaTitle:
+      "Bedste cykel til Zwift 2026 – Hometrainer, smartbike eller spin uden trainer",
     excerpt:
       "Zwift hjemme: hometrainer til egen cykel, Wahoo smart bike eller budget spin — fire Zwift-setups med live priser.",
     metaDescription:
-      "Find den bedste cykel til Zwift i 2026. KICKR CORE, Kickr Bike Shift og Zwift-spin med live priser fra danske partnere.",
+      "Bedste Zwift-cykel 2026: hometrainer til egen cykel, dedicated smartbike (uden hometrainer) eller Zwift-spin. KICKR CORE, Kickr Bike Shift og Odin S1000 med live priser.",
     categorySlug: "motionscykel",
     publishedAt: "2026-11-04",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-17",
     intro:
-      "“Bedste cykel til Zwift” er en af de søgninger, der afgør, om du ender med en frustrerende spin bike uden signal — eller et setup der faktisk spiller med i Watopia. Du skal vælge mellem tre veje: direct drive-hometrainer til din egen racercykel, en dedikeret smartbike du bare sætter dig på, eller en billigere Zwift-kompatibel spin bike. Her får du valget, kriterierne og fire anbefalinger med “Se pris”: Wahoo KICKR CORE 2 og Tacx Neo 2T til egen cykel, Kickr Bike Shift som dedicated indoor-racer, og Odin S1000 som spin-smart indgang.",
+      "“Bedste cykel til Zwift” (og “best Zwift bike”) afgør, om du ender med en frustrerende spin bike uden signal — eller et setup der faktisk spiller med i Watopia. Tre veje: (1) direct drive-hometrainer til din egen racercykel, (2) dedicated smartbike uden hometrainer — sæt dig og kør, eller (3) billigere Zwift-kompatibel spin bike. Her får du valget, kriterierne og fire anbefalinger med “Se pris”: Wahoo KICKR CORE 2 og Tacx Neo 2T til egen cykel, Kickr Bike Shift som dedicated indoor-racer, og Odin S1000 som spin-smart indgang.",
     criteria: [
       {
         title: "Eksplicit Zwift-kompatibilitet",
@@ -2643,6 +2656,16 @@ export const guides: Guide[] = [
         question: "Hvilken cykel er bedst til Zwift?",
         answer:
           "Har du egen racercykel: Wahoo KICKR CORE 2 (eller Tacx Neo 2T som premium). Dedicated uden montering: Kickr Bike Shift. Budget spin-smart: Odin S1000.",
+      },
+      {
+        question: "Kan jeg få en Zwift-cykel uden hometrainer?",
+        answer:
+          "Ja — det er “dedicated smartbike”-vejen. Wahoo Kickr Bike Shift er den dedicated indoor-racer uden daglig montering. Odin S1000 er den billigere Zwift-spin uden trainer. Begge er Zwift-cykler uden separat hometrainer.",
+      },
+      {
+        question: "What is the best Zwift bike in 2026?",
+        answer:
+          "Own a road bike: Wahoo KICKR CORE 2 (or Tacx Neo 2T). Want a dedicated Zwift bike with no trainer mount: Kickr Bike Shift. Budget spin-smart entry: Odin S1000. Same three paths as in this Danish buying guide.",
       },
       {
         question: "Kan jeg køre Zwift på en almindelig spinningcykel?",
@@ -3478,16 +3501,18 @@ export const guides: Guide[] = [
   {
     slug: "bedste-multistation-2026",
     title: "Bedste multistation / Home Gym 2026",
+    metaTitle:
+      "Bedste multistation / home gym 2026 – Vægtstak & loftshøjde",
     excerpt:
       "Vægtstak, loftshøjde og øvelsesantal: sådan vælger du home gym / multistation — plus fire anbefalinger med aktuelle priser.",
     metaDescription:
-      "Find den bedste multistation / home gym til hjemmet i 2026. Guide til vægtstak (67 vs. 145 kg), loftshøjde og øvelser — plus fire anbefalinger med live priser.",
+      "Bedste multistation / home gym 2026. Vægtstak (67 vs. 145 kg), loftshøjde og øvelser — fire anbefalinger med live priser. Weight stack / multitræner? Se også den dedikerede guide.",
     categorySlug: "styrkemaskiner",
     intentSlug: "multistation",
     publishedAt: "2026-11-04",
-    updatedAt: "2026-11-04",
+    updatedAt: "2026-12-17",
     intro:
-      "En multistation (home gym) samler kabeløvelser, lat pulldown, brystpres og ofte benarbejde i én maskine med vægtstak — uden at du skal læsse skiver til hver øvelse. Det er overvældende første gang: kabler, stakke, Smith-racks og navne som Valhalla og Ragnarok. Denne guide skærer det ned til det, der betyder noget: stakkens størrelse, loftshøjde (især i kældre), og hvor mange øvelser du realistisk får. Fire konkrete modeller med shop-links følger med.",
+      "En multistation (home gym) samler kabeløvelser, lat pulldown, brystpres og ofte benarbejde i én maskine med vægtstak — uden at du skal læsse skiver til hver øvelse. Det er overvældende første gang: kabler, stakke, Smith-racks og navne som Valhalla og Ragnarok. Denne guide skærer det ned til det, der betyder noget: stakkens størrelse, loftshøjde (især i kældre), og hvor mange øvelser du realistisk får. Fire konkrete modeller med shop-links følger med. Søger du specifikt “weight stack maskiner” eller “multitræner”? Start med Bedste weight stack / multitræner 2026 — den skiller stak-typerne ad, før du lander her.",
     criteria: [
       {
         title: "Vægtstakkens størrelse",
@@ -3703,6 +3728,7 @@ export const guides: Guide[] = [
       },
     ],
     relatedSlugs: [
+      "bedste-weight-stack-multitraener-2026",
       "stram-kabler-paa-multistation-2026",
       "multistation-til-garage-kaelder-2026",
       "bedste-justerbar-traeningsbaenk-2026",
@@ -3711,6 +3737,7 @@ export const guides: Guide[] = [
       "bedste-airbike-2026",
       "squat-rack-til-lavt-loft-2026",
       "komplet-hjemmegym-under-15000-kr-2026",
+      "bedste-power-rack-squat-rack-2026",
     ],
   },
   {
@@ -6885,16 +6912,17 @@ export const guides: Guide[] = [
   {
     slug: "bedste-billig-crosstrainer-2026",
     title: "Bedste billige crosstrainer 2026",
+    metaTitle: "Billig crosstrainer 2026 – Bedste budget-elliptiske til hjemmet",
     excerpt:
       "Elliptisk træning uden premium-pris: hvad du må ofre, hvad du ikke skal, og fire budget-anbefalinger med live priser.",
     metaDescription:
-      "Bedste billige crosstrainer 2026. Guide til budget, 2-i-1 vs. dedikeret entry og skridtlængde — plus fire anbefalinger med live priser.",
+      "Billig crosstrainer 2026: bedste budget-modeller til hjemmet. 2-i-1 vs. dedikeret entry, skridtlængde og stabilitet — fire anbefalinger med live priser.",
     categorySlug: "crosstrainer",
     intentSlug: "billig",
     publishedAt: "2026-11-12",
-    updatedAt: "2026-11-12",
+    updatedAt: "2026-12-17",
     intro:
-      "En billig crosstrainer skal bygge vanen — ikke erstatte et center på dag ét. Entry-modeller sparer på svinghjul, skærm og “gym-følelse”, men kan stadig levere skånsom helkropscardio, hvis rammen er stabil og skridtet ikke er for kort. Her får du, hvad der er værd at betale for i den lave ende, fire konkrete modeller med shop-links, og hvornår du hellere skal vente og købe midrange.",
+      "En billig crosstrainer skal bygge vanen — ikke erstatte et center på dag ét. Entry-modeller sparer på svinghjul, skærm og “gym-følelse”, men kan stadig levere skånsom helkropscardio, hvis rammen er stabil og skridtet ikke er for kort. Her får du, hvad der er værd at betale for i den lave ende, fire konkrete modeller med shop-links, og hvornår du hellere skal vente og købe midrange — eller gå efter kompakt/foldbar plads i stedet.",
     criteria: [
       {
         title: "Stabilitet før skærm",
@@ -7088,6 +7116,8 @@ export const guides: Guide[] = [
       "bedste-crosstrainer-2026",
       "bedste-kompakt-crosstrainer-2026",
       "bedste-stoejsvag-crosstrainer-2026",
+      "bedste-foldbar-crosstrainer-2026",
+      "bedste-crosstrainer-til-daarlige-knae-2026",
       "romaskine-eller-crosstrainer-2026",
       "ultimative-home-gym-budget-2026",
       "bedste-foldbare-kompakte-traeningsmaskiner-2026",
@@ -7299,6 +7329,7 @@ export const guides: Guide[] = [
       "bedste-crosstrainer-2026",
       "bedste-billig-crosstrainer-2026",
       "bedste-stoejsvag-crosstrainer-2026",
+      "bedste-foldbar-crosstrainer-2026",
       "bedste-foldbare-kompakte-traeningsmaskiner-2026",
       "bedste-kompakt-romaskine-2026",
       "bedste-foldbar-romaskine-2026",
@@ -10180,17 +10211,18 @@ export const guides: Guide[] = [
   {
     slug: "bedste-siddecykel-2026",
     title: "Bedste siddecykel 2026",
+    metaTitle: "Bedste siddecykel 2026 – Recumbent med ryglæn (guide)",
     excerpt:
       "Recumbent med ryglæn og lav indstigning: sådan vælger du siddecykel til hjemmet — og hvilke modeller der er rigtige cykler, ikke pedaltrænere.",
     metaDescription:
-      "Bedste siddecykel 2026. Ryglæn, lav indstigning og stabil ramme — Odin RB-800, Tunturi E60-R og D10 med live priser. Ikke mini-cykler.",
+      "Bedste siddecykel / sidde cykel 2026. Ryglæn, lav indstigning og stabil ramme — Odin RB-800, Tunturi E60-R og D10 med live priser. Ikke mini-cykler.",
     categorySlug: "motionscykel",
     intentSlug: "siddecykel",
     recommendationsHeading: "Anbefalede siddecykler",
     publishedAt: "2026-11-06",
-    updatedAt: "2026-11-06",
+    updatedAt: "2026-12-17",
     intro:
-      "En siddecykel (recumbent) har lav indstigning og et sæde med ryglæn. Du går ind, sætter dig og træder foran dig. Det er derfor, den slår en almindelig motionscykel, når hofter, knæ eller lænd ikke vil svinge benet over en sadel. Denne guide er kun til rigtige siddecykler — ikke de små circulation trainers, som shops også kalder siddecykel.",
+      "En siddecykel (også søgt som “sidde cykel”) har lav indstigning og et sæde med ryglæn. Du går ind, sætter dig og træder foran dig. Det er derfor, den slår en almindelig motionscykel, når hofter, knæ eller lænd ikke vil svinge benet over en sadel. Denne guide er kun til rigtige siddecykler — ikke de små circulation trainers, som shops også kalder siddecykel.",
     criteria: [
       {
         title: "Lav indstigning",
@@ -10663,16 +10695,18 @@ export const guides: Guide[] = [
   {
     slug: "bedste-mavebaenk-rygtraener-2026",
     title: "Bedste mavebænk og rygtræner 2026",
+    metaTitle:
+      "Rygtræner maskine bedst i test 2026 – Mavebænk & hyperextension",
     excerpt:
       "Hyperextension, sit-up og 45 grader: sådan vælger du en dedikeret mave- og rygbænk — plus fire anbefalinger med live priser.",
     metaDescription:
-      "Bedste mavebænk og rygtræner 2026. Stabilitet, højde og fold til hjemmet — med fire dedikerede bænke og live priser fra danske partnere.",
+      "Rygtræner maskine og mavebænk bedst i test 2026. Hyperextension, sit-up og 45 grader — fire dedikerede bænke med live priser fra danske partnere.",
     categorySlug: "styrkemaskiner",
     intentSlug: "traeningsbaenk",
     publishedAt: "2026-11-08",
-    updatedAt: "2026-11-08",
+    updatedAt: "2026-12-17",
     intro:
-      "En justerbar presse-bænk er til bænkpres og skulderpres. En mavebænk og en hyperextension-bænk er noget andet: anklerne låses, og du træner mave eller lænd i et lille footprint. De fylder mindre end et rack, og de er klassisk hjemmeudstyr netop fordi de kan stå i et hjørne — eller foldes væk. Denne guide holder sig til dedikerede mave- og rygbænke. Vil du også presse, så læs Bedste justerbare træningsbænk 2026. Odin 6-i-1 dér er kombi-løsningen, ikke helten her.",
+      "En justerbar presse-bænk er til bænkpres og skulderpres. En mavebænk og en hyperextension-bænk (rygtræner maskine) er noget andet: anklerne låses, og du træner mave eller lænd i et lille footprint. De fylder mindre end et rack, og de er klassisk hjemmeudstyr netop fordi de kan stå i et hjørne — eller foldes væk. Denne guide er vores “rygtræner bedst i test”-valg til dedikerede mave- og rygbænke. Vil du også presse, så læs Bedste justerbare træningsbænk 2026. Odin 6-i-1 dér er kombi-løsningen, ikke helten her.",
     criteria: [
       {
         title: "Mave, ryg eller begge dele",
@@ -10856,6 +10890,11 @@ export const guides: Guide[] = [
       },
     ],
     faqs: [
+      {
+        question: "Hvilken rygtræner maskine er bedst i test?",
+        answer:
+          "Til tung, stabil hyperextension: Odin Semi Pro. Til fold/plads: den foldbare Odin Hyperextension. Til flere brugere/højder: Nordic Fighter 45 Degree. Til mave (ikke lænd): Odin SitUp. Vælg efter øvelse — ikke kun efter “rygtræner” i søgefeltet.",
+      },
       {
         question: "Hvad er forskellen på mavebænk og rygtræner?",
         answer:
@@ -12741,17 +12780,19 @@ export const guides: Guide[] = [
   {
     slug: "bedste-hometrainer-2026",
     title: "Bedste hometrainer 2026 — direct drive vs. wheel-on",
+    metaTitle:
+      "Bedste hometrainer til Zwift 2026 – Direct drive vs. wheel-on",
     excerpt:
       "Spænd din egen racercykel op: direct drive vs. wheel-on, kassette, thru-axle og Zwift — med Wahoo, Tacx og Elite med live priser.",
     metaDescription:
-      "Bedste hometrainer 2026: direct drive vs. wheel-on til egen cykel. KICKR CORE, Tacx Neo, Elite Direto og wheel-on med live priser.",
+      "Bedste hometrainer til Zwift 2026: direct drive vs. wheel-on. KICKR CORE, Tacx Neo, Elite Direto og wheel-on med live priser. Uden egen cykel? Se Zwift-guiden.",
     categorySlug: "motionscykel",
     intentSlug: "hometrainer",
     recommendationsHeading: "Vores anbefalinger",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-17",
     intro:
-      "Har du allerede en race- eller gravelcykel, er en hometrainer ofte det rigtige indoor-køb: du beholder pasform, sadlen og watt-følelsen. Smartcykel-guides dækker dedikerede Zwift-bikes. Her er fokus direct drive vs. wheel-on — kassette, thru-axle, støj og Zwift — plus fire konkrete trainers med “Se pris” via Cykelpartner: Wahoo KICKR CORE 2, Tacx Neo 2T, Elite Direto XR-T og en budget wheel-on.",
+      "Har du allerede en race- eller gravelcykel, er en hometrainer ofte det rigtige indoor-køb — og det folk mener med “bedste hometrainer til Zwift”: du beholder pasform, sadlen og watt-følelsen. Smartcykel-guides dækker dedikerede Zwift-bikes uden trainer. Her er fokus direct drive vs. wheel-on — kassette, thru-axle, støj og Zwift — plus fire konkrete trainers med “Se pris” via Cykelpartner: Wahoo KICKR CORE 2, Tacx Neo 2T, Elite Direto XR-T og en budget wheel-on. Hele Zwift-valget (trainer vs. smartbike vs. spin): Bedste cykel til Zwift 2026.",
     criteria: [
       {
         title: "Direct drive vs. wheel-on",
@@ -12926,6 +12967,11 @@ export const guides: Guide[] = [
     ],
     faqs: [
       {
+        question: "Hvilken hometrainer er bedst til Zwift?",
+        answer:
+          "Til de fleste med egen racercykel: Wahoo KICKR CORE 2. Til premium watt/stilhed: Tacx Neo 2T. Til midrange: Elite Direto XR-T. Wheel-on kun til sjælden brug. Uden egen cykel: Kickr Bike Shift eller Odin S1000 — se Bedste cykel til Zwift 2026.",
+      },
+      {
         question: "Direct drive eller wheel-on?",
         answer:
           "Direct drive til regelmæssig Zwift og præcis watt. Wheel-on til budget og sjælden brug. Smartbike, hvis du ikke vil montere.",
@@ -12953,6 +12999,7 @@ export const guides: Guide[] = [
       "bedste-spinningcykel-2026",
       "bedste-motionscykel-2026",
       "bedste-stoejsvag-motionscykel-lejlighed-2026",
+      "odin-s1000-spinningcykel-2026",
     ],
   },
   {
@@ -14004,18 +14051,20 @@ export const guides: Guide[] = [
   {
     slug: "velorafit-foldbart-loebebaand-2026",
     title: "VeloraFit Foldbart Løbebånd — modelguide 2026",
+    metaTitle:
+      "iHero VeloraFit løbebånd test 2026 – Foldbart bånd anmeldelse",
     excerpt:
       "Alt om VeloraFit foldbart løbebånd hos iHero: 1–12 km/t, 6 % incline, app og LED — hvem den passer til, ærlige fordele/ulemper og aktuel tilbudspris.",
     metaDescription:
-      "Modelguide til VeloraFit Foldbart Løbebånd 2026 (iHero). Foldbart budget-bånd med stigning og app: fordele, ulemper, vs. walking pad — live pris.",
+      "iHero VeloraFit foldbart løbebånd — test og anmeldelse 2026. 1–12 km/t, 6 % incline, FitShow-app: fordele, ulemper, vs. walking pad — live pris hos iHero.",
     categorySlug: "loebebaand",
     intentSlug: "foldbar",
     kind: "modelguide",
     recommendationsHeading: "Modellen",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-17",
     intro:
-      "VeloraFit Foldbart Løbebånd er iHeros pladsbesparende indgang til hjemmeløb: foldbart design, 1–12 km/t, op til 6 % stigning, LED-display og FitShow-app via Bluetooth. Denne modelguide handler kun om den ene maskine — især relevant, når den ligger skarpt i pris. Vil du sammenligne flere foldbare/budget-løbebånd, se Bedste løbebånd 2026.",
+      "Søger du “iHero løbebånd”, lander du typisk på VeloraFit Foldbart Løbebånd — iHeros pladsbesparende indgang til hjemmeløb: foldbart design, 1–12 km/t, op til 6 % stigning, LED-display og FitShow-app via Bluetooth. Denne modelguide er testen af netop den maskine: hvem den passer til, ærlige ulemper, og hvornår du hellere skal have et walking pad eller et kraftigere Ascendic/Reebok-bånd. Vil du sammenligne flere foldbare/budget-løbebånd, se Bedste løbebånd 2026.",
     criteria: [
       {
         title: "Ja — hvis du vil have fold + lidt mere end et gåbånd",
@@ -14112,6 +14161,11 @@ export const guides: Guide[] = [
       },
     ],
     faqs: [
+      {
+        question: "Er VeloraFit det samme som iHero løbebånd?",
+        answer:
+          "Ja i praksis: VeloraFit er brandet på maskinen, iHero er shoppen/partneren. Når folk søger “iHero løbebånd”, er det typisk netop VeloraFit Foldbart Løbebånd denne modelguide handler om.",
+      },
       {
         question: "Er VeloraFit et walking pad?",
         answer:
@@ -14590,18 +14644,19 @@ export const guides: Guide[] = [
   {
     slug: "odin-a1000-airbike-2026",
     title: "Odin A1000 Airbike — modelguide 2026",
+    metaTitle: "Odin A1000 Airbike test 2026 – Anmeldelse & live pris",
     excerpt:
       "Alt om Odin A1000: airbike til HIIT med vindmodstand — hvem den passer til, støj, vs. A800/Assault — og live pris hos Apuls.dk.",
     metaDescription:
-      "Modelguide til Odin A1000 Airbike 2026. Allround hjemme-airbike til HIIT: fordele, ulemper, støj — live pris hos Apuls.",
+      "Odin A1000 airbike — test og anmeldelse 2026. Allround hjemme-airbike til HIIT: fordele, ulemper, støj — live pris hos Apuls.",
     categorySlug: "motionscykel",
     intentSlug: "airbike",
     kind: "modelguide",
     recommendationsHeading: "Modellen",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-17",
     intro:
-      "Odin A1000 er vores “Bedst samlet”-airbike: ægte vindmodstand til arme+ben, bygget til korte, hårde intervaller — uden at hoppe direkte i Assault-priser. Denne modelguide handler kun om A1000: hvem den er til, hvorfor den larmer, og hvornår A800 eller Assault er det bedre køb. Vil du sammenligne flere airbikes, se Bedste airbike 2026.",
+      "Odin A1000 er vores “Bedst samlet”-airbike: ægte vindmodstand til arme+ben, bygget til korte, hårde intervaller — uden at hoppe direkte i Assault-priser. Denne A1000-test handler kun om den ene maskine: hvem den er til, hvorfor den larmer, og hvornår A800 eller Assault er det bedre køb. Vil du sammenligne flere airbikes, se Bedste airbike 2026.",
     criteria: [
       {
         title: "Ja — hvis HIIT med arme+ben er målet",
@@ -14735,18 +14790,20 @@ export const guides: Guide[] = [
   {
     slug: "odin-s1000-spinningcykel-2026",
     title: "Odin S1000 Spinningcykel — modelguide 2026",
+    metaTitle:
+      "Odin S1000 test 2026 – Spinningcykel til Zwift (anmeldelse)",
     excerpt:
       "Alt om Odin S1000: smart spinningcykel til Zwift og Kinomap — hvem den passer til, vs. i-Bike/KICKR, apps og live pris hos Apuls.dk.",
     metaDescription:
-      "Modelguide til Odin S1000 Spinningcykel 2026. Zwift/Kinomap spin-smart uden Peloton-lock-in: fordele, ulemper — live pris hos Apuls.",
+      "Odin S1000 spinningcykel — test og anmeldelse 2026. Zwift- og Kinomap-klar spin-smart uden Peloton-lock-in: fordele, ulemper, vs. KICKR — live pris hos Apuls.",
     categorySlug: "motionscykel",
     intentSlug: "smart",
     kind: "modelguide",
     recommendationsHeading: "Modellen",
     publishedAt: "2026-11-11",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-17",
     intro:
-      "Odin S1000 er vores “Bedst samlet spin-smart”-cykel: eksplicit Zwift- og Kinomap-kompatibilitet, spinning-geometri og frihed til egen tablet — uden Peloton-abonnementslås. Denne modelguide handler kun om S1000: hvem den er til, hvornår den slår Reebok i-Bike, og hvornår du hellere skal have Wahoo KICKR Bike eller en hometrainer til egen racercykel. Vil du sammenligne flere smartcykler, se Bedste smartcykler 2026.",
+      "Odin S1000 er vores “Bedst samlet spin-smart”-cykel — og den model folk søger, når de skriver “Odin S1000” eller “Odin S1000 spinningcykel”. Eksplicit Zwift- og Kinomap-kompatibilitet, spinning-geometri og frihed til egen tablet uden Peloton-abonnementslås. Denne anmeldelse/modelguide handler kun om S1000: hvem den er til, hvornår den slår Reebok i-Bike, og hvornår du hellere skal have Wahoo KICKR Bike eller en hometrainer til egen racercykel. Vil du sammenligne flere smartcykler, se Bedste smartcykler 2026.",
     criteria: [
       {
         title: "Ja — hvis du vil have Zwift/Kinomap uden studium-lock-in",
@@ -14842,6 +14899,11 @@ export const guides: Guide[] = [
       },
     ],
     faqs: [
+      {
+        question: "Er Odin S1000 værd at købe?",
+        answer:
+          "Ja, hvis du vil have Zwift/Kinomap på en spinningcykel uden Peloton-lock-in, og midrange-prisen er ok. Nej, hvis du har egen racercykel (tag en hometrainer) eller jagter KICKR-watt-realisme. Denne modelguide er vores S1000-test med fordele, ulemper og live pris.",
+      },
       {
         question: "Kan jeg køre Zwift på Odin S1000?",
         answer:
@@ -15465,18 +15527,19 @@ export const guides: Guide[] = [
   {
     slug: "titan-life-s72-spinningcykel-2026",
     title: "Titan LIFE S72 Spinningcykel — modelguide 2026",
+    metaTitle: "Titan Life S72 test 2026 – Spinningcykel anmeldelse",
     excerpt:
       "Alt om Titan LIFE S72: allround spinningcykel til hjemmet — hvem den passer til, vs. S11/S62/S96, støj/plads — og live pris hos HomeX.dk.",
     metaDescription:
-      "Modelguide til Titan LIFE S72 Spinningcykel 2026. Allround spin bike til intervaller hjemme: fordele, ulemper — live pris hos HomeX.",
+      "Titan Life S72 spinningcykel — test og anmeldelse 2026. Allround spin bike til intervaller hjemme: fordele, ulemper, vs. S1000 — live pris hos HomeX.",
     categorySlug: "motionscykel",
     intentSlug: "spinning",
     kind: "modelguide",
     recommendationsHeading: "Modellen",
     publishedAt: "2026-11-12",
-    updatedAt: "2026-11-12",
+    updatedAt: "2026-12-17",
     intro:
-      "Titan LIFE S72 er vores “Bedst samlet”-spinningcykel: nok cykel til intervaller flere gange om ugen uden at hoppe direkte i S96-prisen. Denne modelguide handler kun om S72 — hvem den er til, hvornår S11/S62 er nok, og hvornår du hellere skal have smart (S1000) eller en stille kondicykel. Vil du sammenligne flere spin bikes, se Bedste spinningcykel 2026.",
+      "Titan LIFE S72 er vores “Bedst samlet”-spinningcykel: nok cykel til intervaller flere gange om ugen uden at hoppe direkte i S96-prisen. Denne modelguide/anmeldelse handler kun om S72 — hvem den er til, hvornår S11/S62 er nok, og hvornår du hellere skal have smart (Odin S1000) eller en stille kondicykel. Vil du sammenligne flere spin bikes, se Bedste spinningcykel 2026.",
     criteria: [
       {
         title: "Ja — hvis du vil spinne hjemme flere gange om ugen",

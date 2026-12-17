@@ -10,16 +10,18 @@ const recoveryCoreGuides: Guide[] = [
   {
     slug: "den-store-guide-til-isbad-derhjemme-2026",
     title: "Den store guide til isbad derhjemme (2026)",
+    metaTitle:
+      "Bedste isbad til hjemmebrug 2026 – Køb, temperatur & sikkerhed",
     excerpt:
       "Køb, temperatur og sikkerhed: sådan vælger du isbad til have eller altan — plus konkrete anbefalinger med live priser.",
     metaDescription:
-      "Isbad derhjemme 2026: guide til køb (isolering, størrelse, køling), optimal vandtemperatur, tid i vandet og sikkerhed for begyndere. Med anbefalinger og priser.",
+      "Bedste isbad til hjemmebrug 2026. Guide til køb (isolering, størrelse, køling), temperatur, tid i vandet og sikkerhed — med anbefalinger og live priser.",
     categorySlug: "isbad",
     recommendationsHeading: "Anbefalede isbad",
     publishedAt: "2026-11-17",
-    updatedAt: "2026-11-17",
+    updatedAt: "2026-12-17",
     intro:
-      "Et isbad derhjemme behøver ikke et spa-budget — men det behøver heller ikke være en plastikbalje, der knækker i frosten. Denne guide er til dig, der vil købe isbad til haven eller altanen: hvad du skal kigge efter (isolering, størrelse, kølefunktion), hvilken vandtemperatur der giver mening, hvor længe du bør sidde, og de sikkerhedsregler begyndere oftest springer over. Vi anbefaler fire konkrete modeller fra danske partnere — fra billigt kar til premium kuldebad med køleenhed.",
+      "Et isbad derhjemme behøver ikke et spa-budget — men det behøver heller ikke være en plastikbalje, der knækker i frosten. Denne guide er til dig, der søger “bedste isbad” eller “isbad til hjemmebrug”: hvad du skal kigge efter (isolering, størrelse, kølefunktion), hvilken vandtemperatur der giver mening, hvor længe du bør sidde, og de sikkerhedsregler begyndere oftest springer over. Vi anbefaler fire konkrete modeller fra danske partnere — fra billigt kar til premium kuldebad med køleenhed.",
     criteria: [
       {
         title: "Isolering og form — varmen (og kulden) forsvinder hurtigt",
@@ -210,6 +212,11 @@ const recoveryCoreGuides: Guide[] = [
     ],
     faqs: [
       {
+        question: "Hvilket isbad er bedst til hjemmebrug?",
+        answer:
+          "Til at teste vanen: et isoleret kar uden køleenhed. Til hyppig brug året rundt: et sæt med køling. Se anbefalingerne ovenfor — og Bedste billige isbad / Bedste isbad med køling for de skarpe prissnit.",
+      },
+      {
         question: "Hvilken temperatur skal et isbad have?",
         answer:
           "De fleste begyndere klarer sig bedst omkring 10–15 °C. Gå først lavere, når vejrtrækning og kontrol er stabile. Brug termometer — ikke gætværk.",
@@ -253,16 +260,17 @@ const recoveryCoreGuides: Guide[] = [
   {
     slug: "isbad-efter-styrketraening-eller-loeb-2026",
     title: "Isbad efter styrketræning eller løb: Hvornår virker det bedst?",
+    metaTitle: "Isbad efter træning 2026 – Timing for styrke og løb",
     excerpt:
       "Kulde efter kondition vs. tung styrke: timing, muskelvækst og konkrete anbefalinger — uden hype.",
     metaDescription:
-      "Isbad efter træning: forskellen på kulde efter løb/kondition og tung styrketræning, hvor timing kan påvirke muskelvækst. Praktiske anbefalinger til hjemmetrænere.",
+      "Isbad efter træning 2026: hvornår kulde hjælper efter løb/kondition, og hvornår du skal vente efter tung styrke. Praktiske anbefalinger til hjemmetrænere.",
     categorySlug: "isbad",
     recommendationsHeading: "Isbad til din rutine",
     publishedAt: "2026-11-17",
-    updatedAt: "2026-11-17",
+    updatedAt: "2026-12-17",
     intro:
-      "“Tag et isbad efter træning” lyder simpelt — indtil målet er muskelvækst. Kulde kan dæmpe ømhed og føles fantastisk efter lange løbeture, men samme kulde lige efter tung styrke kan bremse den træningsstimulus, du lige har bygget. Denne guide forklarer forskellen på kondition og styrke, giver konkrete timing-anbefalinger, og peger på isbad, der faktisk kan stå i haven, når rutinen er på plads.",
+      "“Isbad efter træning” lyder simpelt — indtil målet er muskelvækst. Kulde kan dæmpe ømhed og føles fantastisk efter lange løbeture, men samme kulde lige efter tung styrke kan bremse den træningsstimulus, du lige har bygget. Denne guide forklarer forskellen på kondition og styrke, giver konkrete timing-anbefalinger, og peger på isbad, der faktisk kan stå i haven, når rutinen er på plads.",
     criteria: [
       {
         title: "Mål først: restitution eller hypertrofi?",
@@ -900,16 +908,18 @@ const recoveryCoreGuides: Guide[] = [
   {
     slug: "er-recovery-boots-pengene-vaerd-2026",
     title: "Er recovery boots pengene værd? En guide til kompressionstøvler",
+    metaTitle:
+      "Recovery boots test 2026 – Virker kompressionsstøvler? (guide)",
     excerpt:
       "Sådan virker kompressionstøvler, hvem får mest ud af dem, og hvad du skal tjekke om tryk, batteri og størrelse før køb.",
     metaDescription:
-      "Recovery boots 2026: er kompressionstøvler pengene værd? Guide til blodcirkulation, løbere/cyklister, trykniveauer, batteritid og størrelser — med anbefalinger.",
+      "Recovery boots test 2026: er kompressionsstøvler pengene værd? Guide til cirkulation, tryk, batteri og størrelser — med anbefalinger og ærlig “virker det”-vurdering.",
     categorySlug: "restitution",
     recommendationsHeading: "Anbefalede recovery boots",
     publishedAt: "2026-11-17",
-    updatedAt: "2026-11-17",
+    updatedAt: "2026-12-17",
     intro:
-      "Recovery boots (kompressionstøvler med luftkamre) lover tungere ben væk på 20–30 minutter. For løbere, cyklister og andre med høj træningsvolumen kan det være pengene værd — for den, der træner to lette pas om ugen, er det ofte dyrt teater. Denne guide forklarer, hvordan støvlerne øger cirkulationen, hvem der får mest ud af dem, og hvad du skal tjekke om trykniveauer, batteritid og størrelser, før du køber.",
+      "Recovery boots (kompressionsstøvler med luftkamre) lover tungere ben væk på 20–30 minutter. For løbere, cyklister og andre med høj træningsvolumen kan det være pengene værd — for den, der træner to lette pas om ugen, er det ofte dyrt teater. Denne recovery boots-test forklarer, hvordan støvlerne øger cirkulationen, hvem der får mest ud af dem, og hvad du skal tjekke om trykniveauer, batteritid og størrelser, før du køber.",
     criteria: [
       {
         title: "Træningsvolumen først",
@@ -1088,9 +1098,14 @@ const recoveryCoreGuides: Guide[] = [
     ],
     faqs: [
       {
-        question: "Virker recovery boots?",
+        question: "Virker recovery boots / kompressionsstøvler?",
         answer:
-          "Mange atleter oplever lettere ben og hurtigere “klar igen”-følelse. Effekten er mest relevant ved høj belastning. De erstatter ikke træning, søvn eller skadesbehandling.",
+          "Mange atleter oplever lettere ben og hurtigere “klar igen”-følelse. Effekten er mest relevant ved høj belastning. De erstatter ikke træning, søvn eller skadesbehandling. Det er kernen i denne recovery boots-test.",
+      },
+      {
+        question: "Er recovery boots pengene værd?",
+        answer:
+          "Ja ved høj træningsvolumen (mange km/timer), hvor benene er flaskehalsen. Nej, hvis du træner sparsomt og håber støvlerne erstatter søvn. Se anbefalingerne ovenfor og Bedste recovery boots 2026 til køb.",
       },
       {
         question: "Hvor længe skal man bruge kompressionstøvler?",

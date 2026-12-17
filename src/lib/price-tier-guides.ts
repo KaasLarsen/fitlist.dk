@@ -1074,16 +1074,18 @@ export const priceTierGuides: Guide[] = [
   {
     slug: "bedste-gaabaand-under-2500-kr-2026",
     title: "Bedste gåbånd under 2.500 kr. (2026)",
+    metaTitle:
+      "Gåbånd under 2.500 kr. bedst i test 2026 – Walking pad budget",
     excerpt:
       "Walking pads under 2.500 kr. til desk, stue og vane: WorkWalk, Ascendic Essential, Walkingpad med stigning — og Titan W10 tæt på loftet.",
     metaDescription:
-      "Bedste gåbånd under 2.500 kr. 2026. WorkWalk Classic, Ascendic Essential, Walkingpad 15% og Titan W10 — live priser til kontor og hjem.",
+      "Gåbånd under 2.500 kr. bedst i test 2026. WorkWalk Classic, Ascendic Essential, Walkingpad 15% og Titan W10 — live priser til kontor og hjem.",
     categorySlug: "loebebaand",
     intentSlug: "gaabaand",
     publishedAt: "2026-11-17",
-    updatedAt: "2026-11-17",
+    updatedAt: "2026-12-17",
     intro:
-      "Et gåbånd under 2.500 kr. skal give skridt — ikke sprint. Det er den realistiske cardio-indgang til kontor, hjemmekontor og lejlighed, når et løbebånd er for dyrt, for støjende eller for stort. Her får du fire walking pads i den lave ende: WorkWalk Classic som skarp entry, Ascendic Essential som Fitlist-favorit til lejlighed, Walkingpad med 15 % stigning når du mangler intensitet, og Titan Walking W10 som opgradering tæt på loftet. Skal du kunne løbe? Se Bedste løbebånd under 4.000 kr. i stedet.",
+      "Et gåbånd under 2.500 kr. skal give skridt — ikke sprint. Det er den realistiske cardio-indgang til kontor, hjemmekontor og lejlighed, når et løbebånd er for dyrt, for støjende eller for stort. Her er vores budget-“walking pad bedst i test” med fire pads i den lave ende: WorkWalk Classic som skarp entry, Ascendic Essential som Fitlist-favorit til lejlighed, Walkingpad med 15 % stigning når du mangler intensitet, og Titan Walking W10 som opgradering tæt på loftet. Skal du kunne løbe? Se Bedste løbebånd under 4.000 kr. i stedet.",
     criteria: [
       {
         title: "Gangtempo — ikke løb",

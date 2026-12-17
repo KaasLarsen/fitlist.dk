@@ -963,9 +963,9 @@ export const problemSolverGuides: Guide[] = [
       { productId: "ryg-r10", label: "Helkrop siddende" },
     ],
     publishedAt: "2026-11-18",
-    updatedAt: "2026-11-18",
+    updatedAt: "2026-12-17",
     intro:
-      "Når ryggen eller knæene protesterer, er “bare løb dig i form” ofte den dyreste idé. Forskellen på maskiner handler især om stød, støtte og hvor kontrolleret bevægelsen er. Denne guide forklarer crosstrainer vs. løbebånd, hvornår siddecykel vinder, og hvilke modeller der typisk føles tryggere. Det er produktguide — ikke diagnose. Ved akut smerte, udstråling, hævelse eller post-op: følg læge/fysioterapeut. Dybere knæfokus: Bedste knævenlig genoptræning. Senior/tryghed: Bedste træningsudstyr til seniorer.",
+      "Når ryggen eller knæene protesterer, er “bare løb dig i form” ofte den dyreste idé. Forskellen på maskiner handler især om stød, støtte og hvor kontrolleret bevægelsen er — typisk det folk spørger om med “hvilke træningsmaskiner er mest skånsomme for knæene?”. Denne guide forklarer crosstrainer vs. løbebånd, hvornår siddecykel vinder, og hvilke modeller der typisk føles tryggere. Det er produktguide — ikke diagnose. Ved akut smerte, udstråling, hævelse eller post-op: følg læge/fysioterapeut. Dybere knæfokus: Bedste knævenlig genoptræning. Senior/tryghed: Bedste træningsudstyr til seniorer.",
     criteria: [
       {
         title: "Stød: løbebånd vs. elliptisk",
@@ -1142,6 +1142,11 @@ export const problemSolverGuides: Guide[] = [
       },
     ],
     faqs: [
+      {
+        question: "Hvilke træningsmaskiner er mest skånsomme for knæene?",
+        answer:
+          "Typisk crosstrainer, siddecykel med ryglæn og magnet-romaskine med god teknik — lavere stød end løbebånd. Individuelt: følg smertereaktion og faglig vejledning. Se også Bedste crosstrainer til dårlige knæ og Bedste knævenlig genoptræning.",
+      },
       {
         question: "Er crosstrainer bedre end løbebånd for knæene?",
         answer:
