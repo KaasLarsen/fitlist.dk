@@ -62,6 +62,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.4,
     },
     {
+      url: canonical("/forhandlere"),
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.4,
+    },
+    {
       url: canonical("/saadan-tjener-vi-penge"),
       lastModified: now,
       changeFrequency: "monthly",

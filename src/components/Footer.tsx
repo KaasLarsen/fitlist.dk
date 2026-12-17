@@ -62,6 +62,12 @@ export function Footer() {
             Om
           </Link>
           <Link
+            href="/forhandlere"
+            className="transition-colors hover:text-foreground"
+          >
+            Forhandlere
+          </Link>
+          <Link
             href="/saadan-tjener-vi-penge"
             className="transition-colors hover:text-foreground"
           >
