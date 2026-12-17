@@ -1,9 +1,14 @@
 import type { MetadataRoute } from "next";
 import { categories, categoryIntentHref } from "@/lib/categories";
+import { getMachineCatalog } from "@/lib/feeds/catalog";
+import {
+  filterShoppingProducts,
+  shoppingProductPath,
+} from "@/lib/feeds/shopping";
 import { getAllGuides, guidePath } from "@/lib/guides";
 import { canonical } from "@/lib/site";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
 
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -105,5 +110,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   );
 
-  return [...staticRoutes, ...guideRoutes, ...categoryRoutes, ...intentRoutes];
+  let productRoutes: MetadataRoute.Sitemap = [];
+  try {
+    const catalog = await getMachineCatalog();
+    productRoutes = filterShoppingProducts(catalog)
+      .map((product) => shoppingProductPath(product))
+      .filter((path): path is string => path != null)
+      .map((path) => ({
+        url: canonical(path),
+        lastModified: now,
+        changeFrequency: "daily" as const,
+        priority: 0.65,
+      }));
+  } catch {
+    productRoutes = [];
+  }
+
+  return [
+    ...staticRoutes,
+    ...guideRoutes,
+    ...categoryRoutes,
+    ...intentRoutes,
+    ...productRoutes,
+  ];
 }
